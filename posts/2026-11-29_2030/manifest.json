@@ -1,0 +1,179 @@
+{
+  "run_id": "2026-11-29_2030",
+  "content_mode": "life_dialogue",
+  "mood": "comic",
+  "topic": "替退休媽媽答應遛狗，把自己的人情交給她",
+  "image_paths": [
+    "assets/2026-11-29_2030_deadpan_joke_01.png",
+    "assets/2026-11-29_2030_deadpan_joke_02.png",
+    "assets/2026-11-29_2030_deadpan_joke_03.png",
+    "assets/2026-11-29_2030_deadpan_joke_04.png",
+    "assets/2026-11-29_2030_deadpan_joke_05.png"
+  ],
+  "caption_path": "captions/2026-11-29_2030_deadpan_joke.md",
+  "prompt_path": "prompts/2026-11-29_2030_generation_prompt.md",
+  "status": "generated",
+  "story_lines": [
+    "貓：你答應遛狗，拿媽的鞋？",
+    "我：媽退休，正好多走走。",
+    "貓：阿姨是拜託誰？",
+    "我：我啊，但我不敢說沒空。",
+    "貓：你的人情，媽在遛。"
+  ],
+  "growth_experiment": {
+    "id": "organic_v4_action_scale_20261120_explore",
+    "label": "首格動作中近景（免費探索，非優勝）",
+    "hook_style": "第一格直接是貓對眼前動作的吐槽或追問；含說話者最多16字，具體到能看見矛盾，不先講道理。首格只改取景尺度：Roberto的臉、正在做事的手、關鍵道具與賓士貓表情作中近景，占去大半畫面，減少無關空白；完整首句仍清楚，不裁掉貓或關鍵動作。其餘四頁、首句說話者既有輪替、題材輪替、五頁30秒與音樂時段不變。",
+    "topic_pillar": "家庭：關心與替別人做決定的界線",
+    "conclusion_style": "貓一句話翻轉前面場景；自然有餘味即可，不硬塞教訓或制式判斷問句",
+    "cta_style": "用故事最後一句收尾；不索取留言、按讚、分享或收藏",
+    "reel_seconds": 30,
+    "cycle_id": "organic_v4_action_scale_20261120",
+    "scheduled_for": "2026-11-29",
+    "review_on": "2026-12-04",
+    "checkpoint_on": "2026-11-24",
+    "status": "free_exploration_not_winner",
+    "hypothesis": "只改首格動作取景尺度；與舊期僅描述性比較，故事不同不能歸因。",
+    "decision_rule": "同齡72–96小時至少5篇、觸及200；分享收藏為0不得稱勝出。12/18硬期限重新決定去留，不自動加權或付費。",
+    "speaker_rotation": "貓先戳破一句",
+    "starts_on": "2026-11-20",
+    "decision_deadline": "2026-12-18"
+  },
+  "reel_target_seconds": 30,
+  "suggested_page_durations_seconds": [
+    5,
+    6,
+    5,
+    6,
+    8
+  ],
+  "music_profile": "playful_clown_instrumental_v1",
+  "soundtrack_profile": "playful_clown_instrumental_v1",
+  "media_scope": "carousel stills only; timing and soundtrack metadata for downstream pipeline; no video/audio generated in this task",
+  "generation_method": "built-in image_gen; sips size normalization only",
+  "generation_sources": [
+    "/Users/roberto/.codex/generated_images/01a22749-ba42-7531-9bb2-d9ec9854e838/exec-ae5f4a04-788f-4f9e-ac13-3a4ef2c75086.png",
+    "/Users/roberto/.codex/generated_images/01a22749-ba42-7531-9bb2-d9ec9854e838/exec-cdf21bad-0896-4274-a9cb-a4a64fe7a12c.png",
+    "/Users/roberto/.codex/generated_images/01a22749-ba42-7531-9bb2-d9ec9854e838/exec-6b5a596a-80f5-4dc4-9902-df07a79cb440.png",
+    "/Users/roberto/.codex/generated_images/01a22749-ba42-7531-9bb2-d9ec9854e838/exec-fd37a79b-c6e3-48fd-a037-1a9e85f7e657.png",
+    "/Users/roberto/.codex/generated_images/01a22749-ba42-7531-9bb2-d9ec9854e838/exec-8a50c910-235f-4c7f-a4c4-4bae3efc1631.png"
+  ],
+  "reference_study_status": "unavailable; original five-beat fallback",
+  "likeness_reference": "assets/main_character_reference.jpg",
+  "brand_style_reference": "assets/2026-11-28_2030_deadpan_joke_01.png",
+  "trend_used": false,
+  "validation": {
+    "image_count": 5,
+    "dimensions": [
+      1080,
+      1350
+    ],
+    "opening_line_character_count": 13,
+    "caption_hashtags": [
+      "#人生對話",
+      "#家庭日常",
+      "#關心與界線",
+      "#不好意思拒絕"
+    ],
+    "caption_ends_with_final_story_line": true,
+    "visual_review": "passed; independent reviewer opened all five final files and confirmed exact Traditional Chinese, punctuation, single-scene layout, readable safe margins, consistent character identity/wardrobe/animals/props, first-page closer framing, no obvious malformed limbs",
+    "text_review": "OCR Han characters match pages 2,3,4; OCR misread 遛 in pages 1 and 5; both pages manually and independently visually confirmed correct. OCR punctuation normalized to ASCII; artwork punctuation visually verified.",
+    "image_integrity": [
+      {
+        "path": "assets/2026-11-29_2030_deadpan_joke_01.png",
+        "width": 1080,
+        "height": 1350,
+        "bytes": 2147092,
+        "sha256": "8c7d6922fc50d974c4d59857a90f1b954c541199f64cd02177713eb8353b7d53",
+        "headline_ocr": "貓:你答應名狗,拿媽的鞋?",
+        "headline_han_match": false,
+        "headline_ocr_bounds_px": [
+          175,
+          76,
+          906,
+          156
+        ]
+      },
+      {
+        "path": "assets/2026-11-29_2030_deadpan_joke_02.png",
+        "width": 1080,
+        "height": 1350,
+        "bytes": 2177164,
+        "sha256": "91b422fcdde679fc58f67e3ed7b4a4812243f7719990a7426bf38973053ef1c8",
+        "headline_ocr": "我:媽退休,正好多走走。",
+        "headline_han_match": true,
+        "headline_ocr_bounds_px": [
+          113,
+          94,
+          979,
+          164
+        ]
+      },
+      {
+        "path": "assets/2026-11-29_2030_deadpan_joke_03.png",
+        "width": 1080,
+        "height": 1350,
+        "bytes": 2073273,
+        "sha256": "21e06f607ff646def2f93e9fd58d405b8f495beb567e582f11b20d66bc5495d3",
+        "headline_ocr": "貓:阿姨是拜託誰?",
+        "headline_han_match": true,
+        "headline_ocr_bounds_px": [
+          168,
+          78,
+          914,
+          189
+        ]
+      },
+      {
+        "path": "assets/2026-11-29_2030_deadpan_joke_04.png",
+        "width": 1080,
+        "height": 1350,
+        "bytes": 2245004,
+        "sha256": "c42ce5eb72d674cb0ddcfe808c564a60848e0ffd71c47d04e19c070bbfcab7d8",
+        "headline_ocr": "我:我啊,但我不敢說沒空。",
+        "headline_han_match": true,
+        "headline_ocr_bounds_px": [
+          120,
+          84,
+          952,
+          175
+        ]
+      },
+      {
+        "path": "assets/2026-11-29_2030_deadpan_joke_05.png",
+        "width": 1080,
+        "height": 1350,
+        "bytes": 2091808,
+        "sha256": "c06d1e7a0b01cdd7110292d0bbfc60709b0679562c96f9759692d6aaa224b2d0",
+        "headline_ocr": "貓:你的人情,媽在扣。",
+        "headline_han_match": false,
+        "headline_ocr_bounds_px": [
+          122,
+          101,
+          960,
+          204
+        ]
+      }
+    ],
+    "candidate_count": 12,
+    "nonworkplace_candidate_count": 12,
+    "selected_candidate_score": 19,
+    "scores_are_editorial_hypotheses": true,
+    "recent_posts_compared": 20,
+    "broader_archive_check": "Checked prior family stories and all published captions for dog-walking setup. Shares shoe prop with 10/01 but differs in dilemma, scene action and payoff: outsourced social obligation rather than controlling gift recipient.",
+    "refinements": "P1 headline reduced for safe margins. P3 corrected extra cat foreleg and moved mother's shoes back to floor. P5 corrected extra cat foreleg. All final assets re-inspected.",
+    "no_instagram_publish": true,
+    "no_git_push": true
+  },
+  "publish_format": "reel",
+  "video_path": "assets/2026-11-29_2030_deadpan_joke_reel.mp4",
+  "motion_style": "mini_clown_2_5d_v1",
+  "reel_seconds": 30,
+  "page_durations": [
+    5.0,
+    6.333,
+    6.333,
+    6.333,
+    6.0
+  ]
+}
