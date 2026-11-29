@@ -12,7 +12,7 @@
   ],
   "caption_path": "captions/2026-11-29_2030_deadpan_joke.md",
   "prompt_path": "prompts/2026-11-29_2030_generation_prompt.md",
-  "status": "generated",
+  "status": "published",
   "story_lines": [
     "貓：你答應遛狗，拿媽的鞋？",
     "我：媽退休，正好多走走。",
@@ -175,5 +175,9 @@
     6.333,
     6.333,
     6.0
-  ]
+  ],
+  "instagram_media_id": "18358440802267834",
+  "instagram_story_media_id": "18112016888363956",
+  "instagram_story_status": "published",
+  "published_at": "2026-11-29T20:48:34"
 }
