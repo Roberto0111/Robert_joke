@@ -1,0 +1,200 @@
+{
+  "run_id": "2026-11-30_2030",
+  "content_mode": "life_dialogue",
+  "mood": "comic",
+  "topic": "帶便當仍跟團訂餐，怕被排擠卻先塞滿冰箱",
+  "image_paths": [
+    "assets/2026-11-30_2030_deadpan_joke_01.png",
+    "assets/2026-11-30_2030_deadpan_joke_02.png",
+    "assets/2026-11-30_2030_deadpan_joke_03.png",
+    "assets/2026-11-30_2030_deadpan_joke_04.png",
+    "assets/2026-11-30_2030_deadpan_joke_05.png"
+  ],
+  "caption_path": "captions/2026-11-30_2030_deadpan_joke.md",
+  "prompt_path": "prompts/2026-11-30_2030_generation_prompt.md",
+  "status": "generated",
+  "story_lines": [
+    "我：帶便當，還跟團訂餐。",
+    "我：昨天那盒，也還在冰箱。",
+    "貓：那今天幹嘛又訂？",
+    "我：怕我不跟，下次就沒人揪。",
+    "貓：你還沒被排擠，冰箱先滿員。"
+  ],
+  "growth_experiment": {
+    "id": "organic_v4_action_scale_20261120_explore",
+    "label": "首格動作中近景（免費探索，非優勝）",
+    "hook_style": "第一格直接是Roberto坦白自己正在做的尷尬選擇；含說話者最多16字，具體到能看見矛盾，不先講道理。首格只改取景尺度：Roberto的臉、正在做事的手、關鍵道具與賓士貓表情作中近景，占去大半畫面，減少無關空白；完整首句仍清楚，不裁掉貓或關鍵動作。其餘四頁、首句說話者既有輪替、題材輪替、五頁30秒與音樂時段不變。",
+    "topic_pillar": "工作：一個具體日常選擇；不要再寫離職或沉沒成本",
+    "conclusion_style": "貓一句話翻轉前面場景；自然有餘味即可，不硬塞教訓或制式判斷問句",
+    "cta_style": "用故事最後一句收尾；不索取留言、按讚、分享或收藏",
+    "reel_seconds": 30,
+    "cycle_id": "organic_v4_action_scale_20261120",
+    "scheduled_for": "2026-11-30",
+    "review_on": "2026-12-04",
+    "checkpoint_on": "2026-11-24",
+    "status": "free_exploration_not_winner",
+    "hypothesis": "只改首格動作取景尺度；與舊期僅描述性比較，故事不同不能歸因。",
+    "decision_rule": "同齡72–96小時至少5篇、觸及200；分享收藏為0不得稱勝出。12/18硬期限重新決定去留，不自動加權或付費。",
+    "speaker_rotation": "Roberto先自曝一句",
+    "starts_on": "2026-11-20",
+    "decision_deadline": "2026-12-18"
+  },
+  "reel_target_seconds": 30,
+  "suggested_page_durations_seconds": [
+    5,
+    6.333,
+    6.333,
+    6.333,
+    6
+  ],
+  "music_profile": "playful_clown_instrumental_v1",
+  "soundtrack_profile": "playful_clown_instrumental_v1",
+  "mood_reason": "帶了便當仍多買一餐的可見自我打臉，貓將尚未發生的社交排擠翻成已發生的冰箱滿員。",
+  "soundtrack_reason": "原創俏皮撥弦、短促低音與木魚承接塞便當的尷尬及冷吐槽，無旁白；不變更原時段。",
+  "media_scope": "carousel stills only; fixed timing and soundtrack metadata for downstream pipeline; no video/audio generated in this task",
+  "generation_method": "built-in image_gen; sips final size normalization only",
+  "generation_sources": [
+    "/Users/roberto/.codex/generated_images/01a22c70-77d9-7300-9ba8-7555198d0d0c/exec-4a0eb81b-5dc5-431c-944a-11ff5cc70fda.png",
+    "/Users/roberto/.codex/generated_images/01a22c70-77d9-7300-9ba8-7555198d0d0c/exec-fedec4be-f051-4a57-96b9-1c2859913389.png",
+    "/Users/roberto/.codex/generated_images/01a22c70-77d9-7300-9ba8-7555198d0d0c/exec-57a0cefb-7cdc-455c-a8c8-c975ad59e1ed.png",
+    "/Users/roberto/.codex/generated_images/01a22c70-77d9-7300-9ba8-7555198d0d0c/exec-09f3c53f-1e9a-4044-afb3-0522f73781bd.png",
+    "/Users/roberto/.codex/generated_images/01a22c70-77d9-7300-9ba8-7555198d0d0c/exec-cb6d829d-e311-4197-9aa7-014dc5734ddd.png"
+  ],
+  "generation_calls": 11,
+  "final_deliverable_image_count": 5,
+  "reference_study_status": "unavailable; original five-beat fallback",
+  "likeness_reference": "assets/main_character_reference.jpg",
+  "brand_style_reference": "assets/2026-11-29_2030_deadpan_joke_01.png",
+  "trend_used": false,
+  "validation": {
+    "image_count": 5,
+    "dimensions": [
+      1080,
+      1350
+    ],
+    "opening_line_character_count": 12,
+    "caption_hashtags": [
+      "#人生對話",
+      "#職場日常",
+      "#便當日常",
+      "#團訂午餐"
+    ],
+    "caption_ends_with_final_story_line": true,
+    "candidate_count": 12,
+    "nonworkplace_candidate_count": 8,
+    "selected_candidate_score": 19,
+    "selected_candidate_scores": [
+      5,
+      5,
+      4,
+      5
+    ],
+    "scores_are_editorial_hypotheses": true,
+    "recent_posts_compared": 20,
+    "visual_review": "passed; independent reviewer opened all five final PNGs and verified exact headline text/punctuation, single scene per page, no face overlap or cut text, likeness/wardrobe/cat continuity, closer page1 framing, no apparent malformed limbs",
+    "text_review": "All five Traditional Chinese headlines match chi_tra+eng OCR after normalizing punctuation; full-width punctuation manually and independently visually confirmed.",
+    "continuity": "Two full lunchboxes, mustard left and teal right in P2/P5; closed fridge in P3/P4; consistent coral-striped takeaway bag and charcoal/gray/red outfit. Lower fridge compartment is closed machinery housing, not empty food storage.",
+    "refinements": "P2 hinge/box order/capacity; P3/P4 wider composition and closed door; P5 capacity and hand touching today's teal box; P4 headline size. All artwork edits performed by image_gen.",
+    "broader_archive_check": "09/25 solitary lunch excuse;07/29 disguised convenience-store meal;07/19 microwave joke;08/18 discount groceries checked. Different motive, action and payoff.",
+    "no_instagram_publish": true,
+    "no_git_push": true,
+    "image_integrity": [
+      {
+        "path": "assets/2026-11-30_2030_deadpan_joke_01.png",
+        "width": 1080,
+        "height": 1350,
+        "mode": "RGB",
+        "bytes": 2041653,
+        "sha256": "5075e6b599eb4063475b07173bb1fd1971a03fd32d20af8a349aa75f6d1a3d74",
+        "headline_ocr": "我:帶便當,還跟團訂餐。",
+        "headline_ocr_bounds_px": [
+          108,
+          80,
+          979,
+          183
+        ],
+        "ocr_error": null,
+        "headline_matches_after_punctuation_normalization": true
+      },
+      {
+        "path": "assets/2026-11-30_2030_deadpan_joke_02.png",
+        "width": 1080,
+        "height": 1350,
+        "mode": "RGB",
+        "bytes": 1764666,
+        "sha256": "dfa1b9f3a235ddae38fe2b1416fd18a35bf0d33bacce2c7742142e16253596df",
+        "headline_ocr": "我:昨天那盒,也還在冰箱。",
+        "headline_ocr_bounds_px": [
+          121,
+          112,
+          961,
+          203
+        ],
+        "ocr_error": null,
+        "headline_matches_after_punctuation_normalization": true
+      },
+      {
+        "path": "assets/2026-11-30_2030_deadpan_joke_03.png",
+        "width": 1080,
+        "height": 1350,
+        "mode": "RGB",
+        "bytes": 1622774,
+        "sha256": "d7791cfccd8f4136c3285e909b0ec2c6275be768219af3c8b95d31a8e30a0eb9",
+        "headline_ocr": "貓:那今天幹嘛又訂?",
+        "headline_ocr_bounds_px": [
+          221,
+          94,
+          862,
+          180
+        ],
+        "ocr_error": null,
+        "headline_matches_after_punctuation_normalization": true
+      },
+      {
+        "path": "assets/2026-11-30_2030_deadpan_joke_04.png",
+        "width": 1080,
+        "height": 1350,
+        "mode": "RGB",
+        "bytes": 1628156,
+        "sha256": "3f7f3b0f2d29bc4b16d7aa87842fd11e320b7d3a402e58fd831b9e2025b77520",
+        "headline_ocr": "我:怕我不跟,下次就沒人揪。",
+        "headline_ocr_bounds_px": [
+          94,
+          99,
+          994,
+          188
+        ],
+        "ocr_error": null,
+        "headline_matches_after_punctuation_normalization": true
+      },
+      {
+        "path": "assets/2026-11-30_2030_deadpan_joke_05.png",
+        "width": 1080,
+        "height": 1350,
+        "mode": "RGB",
+        "bytes": 1889058,
+        "sha256": "76c9b3fc5f5a2d80c72d31575c9dd8c320dd2f79640873c53c71f88b50d92d2b",
+        "headline_ocr": "貓:你還沒被排擠,冰箱先滿員。",
+        "headline_ocr_bounds_px": [
+          167,
+          90,
+          922,
+          169
+        ],
+        "ocr_error": null,
+        "headline_matches_after_punctuation_normalization": true
+      }
+    ]
+  },
+  "publish_format": "reel",
+  "video_path": "assets/2026-11-30_2030_deadpan_joke_reel.mp4",
+  "motion_style": "mini_clown_2_5d_v1",
+  "reel_seconds": 30,
+  "page_durations": [
+    5.0,
+    6.333,
+    6.333,
+    6.333,
+    6.0
+  ]
+}
