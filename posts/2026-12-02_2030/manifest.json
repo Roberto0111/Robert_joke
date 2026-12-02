@@ -12,7 +12,7 @@
   ],
   "caption_path": "captions/2026-12-02_2030_deadpan_joke.md",
   "prompt_path": "prompts/2026-12-02_2030_generation_prompt.md",
-  "status": "generated",
+  "status": "published",
   "story_lines": [
     "我：退衣服，又買條圍巾。",
     "我：退款還沒收，就先挑顏色。",
@@ -268,5 +268,9 @@
     6.333,
     6.333,
     6.0
-  ]
+  ],
+  "instagram_media_id": "18656155243031844",
+  "instagram_story_media_id": "18019690919994818",
+  "instagram_story_status": "published",
+  "published_at": "2026-12-02T20:55:25"
 }
