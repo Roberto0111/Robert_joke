@@ -1,0 +1,272 @@
+{
+  "run_id": "2026-12-02_2030",
+  "content_mode": "life_dialogue",
+  "mood": "comic",
+  "topic": "退貨怕店員白忙，又買圍巾",
+  "image_paths": [
+    "assets/2026-12-02_2030_deadpan_joke_01.png",
+    "assets/2026-12-02_2030_deadpan_joke_02.png",
+    "assets/2026-12-02_2030_deadpan_joke_03.png",
+    "assets/2026-12-02_2030_deadpan_joke_04.png",
+    "assets/2026-12-02_2030_deadpan_joke_05.png"
+  ],
+  "caption_path": "captions/2026-12-02_2030_deadpan_joke.md",
+  "prompt_path": "prompts/2026-12-02_2030_generation_prompt.md",
+  "status": "generated",
+  "story_lines": [
+    "我：退衣服，又買條圍巾。",
+    "我：退款還沒收，就先挑顏色。",
+    "貓：你缺圍巾？",
+    "我：不缺，怕店員白忙一場。",
+    "貓：這條圍巾，是退貨手續費。"
+  ],
+  "growth_experiment": {
+    "id": "organic_v4_action_scale_20261120_explore",
+    "label": "首格動作中近景（免費探索，非優勝）",
+    "hook_style": "第一格直接是Roberto坦白自己正在做的尷尬選擇；含說話者最多16字，具體到能看見矛盾，不先講道理。首格只改取景尺度：Roberto的臉、正在做事的手、關鍵道具與賓士貓表情作中近景，占去大半畫面，減少無關空白；完整首句仍清楚，不裁掉貓或關鍵動作。其餘四頁、首句說話者既有輪替、題材輪替、五頁30秒與音樂時段不變。",
+    "topic_pillar": "消費：省錢、衝動購物與面子",
+    "conclusion_style": "貓一句話翻轉前面場景；自然有餘味即可，不硬塞教訓或制式判斷問句",
+    "cta_style": "用故事最後一句收尾；不索取留言、按讚、分享或收藏",
+    "reel_seconds": 30,
+    "cycle_id": "organic_v4_action_scale_20261120",
+    "scheduled_for": "2026-12-02",
+    "review_on": "2026-12-04",
+    "checkpoint_on": "2026-11-24",
+    "status": "free_exploration_not_winner",
+    "hypothesis": "只改首格動作取景尺度；與舊期僅描述性比較，故事不同不能歸因。",
+    "decision_rule": "同齡72–96小時至少5篇、觸及200；分享收藏為0不得稱勝出。12/18硬期限重新決定去留，不自動加權或付費。",
+    "speaker_rotation": "Roberto先自曝一句",
+    "starts_on": "2026-11-20",
+    "decision_deadline": "2026-12-18"
+  },
+  "reel_target_seconds": 30,
+  "suggested_page_durations_seconds": [
+    5,
+    6.333,
+    6.333,
+    6.333,
+    6
+  ],
+  "music_profile": "playful_clown_instrumental_v1",
+  "soundtrack_profile": "playful_clown_instrumental_v1",
+  "mood_reason": "退衣服同時補買的可見自我打臉；退款未收先比色，貓最後將不需要的圍巾重新命名為自己加收的退貨手續費。",
+  "soundtrack_reason": "原創俏皮撥弦、短促低音與木魚適合客氣到再花錢的尷尬動作及最後冷吐槽；無旁白，原音樂時段不變。",
+  "media_scope": "carousel stills only; timing and soundtrack metadata for downstream pipeline; no reel or audio generated",
+  "generation_method": "built-in image_gen; sips used only for final size normalization",
+  "generation_sources": [
+    "/Users/roberto/.codex/generated_images/01a236bc-e5fc-7bb3-b7cc-803535e421f3/exec-1b0f6dab-1d5d-4bf1-aebc-970394b0c161.png",
+    "/Users/roberto/.codex/generated_images/01a236bc-e5fc-7bb3-b7cc-803535e421f3/exec-b268ecdf-0bea-448c-acca-e31d540461ef.png",
+    "/Users/roberto/.codex/generated_images/01a236bc-e5fc-7bb3-b7cc-803535e421f3/exec-955baa28-c465-487d-92f8-0caccac9aa34.png",
+    "/Users/roberto/.codex/generated_images/01a236bc-e5fc-7bb3-b7cc-803535e421f3/exec-3d44bb55-7c31-46e9-a2d3-29d48bedd4d8.png",
+    "/Users/roberto/.codex/generated_images/01a236bc-e5fc-7bb3-b7cc-803535e421f3/exec-558943c2-0d5c-4cde-a63f-a4046a269dcc.png"
+  ],
+  "generation_calls": 8,
+  "final_deliverable_image_count": 5,
+  "reference_study_status": "unavailable; original five-beat fallback",
+  "likeness_reference": "assets/main_character_reference.jpg",
+  "trend_used": false,
+  "editorial_decision": {
+    "assigned_topic": "消費：省錢、衝動購物與面子",
+    "assigned_hook_arm": "Roberto自曝＋首格動作中近景",
+    "audience_dilemma": "退回不合衣服，卻擔心店員白忙，補買不需要的圍巾。",
+    "visible_first_frame_action": "推回青綠衣服，同時抽起酒紅圍巾；退款信封與完整賓士貓在櫃檯。",
+    "payoff_mechanism": "把商品重新解讀為自己加收的退貨手續費；不是店家真正收費。",
+    "specific_sharing_hypothesis": "退換貨總會不好意思、最後再買一件的朋友。此為編輯假設，非成效。",
+    "difference_from_latest_20": "服飾店退貨與自我補償，非盲盒填缺、包裝排場、群體歸屬或收納佔位；五頁不同手部動作與貓反應。"
+  },
+  "validation": {
+    "image_count": 5,
+    "dimensions": [
+      1080,
+      1350
+    ],
+    "opening_line_character_count": 12,
+    "caption_hashtags": [
+      "#人生對話",
+      "#消費日常",
+      "#退貨",
+      "#不好意思"
+    ],
+    "caption_ends_with_final_story_line": true,
+    "candidate_count": 12,
+    "nonworkplace_candidate_count": 12,
+    "selected_candidate_score": 19,
+    "scores_are_editorial_hypotheses": true,
+    "latest_20_date_range": [
+      "2026-11-12",
+      "2026-12-01"
+    ],
+    "text_manually_verified": true,
+    "consistent_characters_and_wardrobe": true,
+    "cat_present_all_pages": true,
+    "one_scene_per_image": true,
+    "no_text_over_faces": true,
+    "ocr_titles_match_ignoring_punctuation": true,
+    "ocr_method": "Tesseract chi_tra+eng, original full-page detections; headline selected from observed title band y<0.12 and width>0.25. Full-page hair false positives excluded only from title comparison. Punctuation visually checked. Native Vision runtime unavailable.",
+    "images": [
+      {
+        "path": "assets/2026-12-02_2030_deadpan_joke_01.png",
+        "format": "PNG",
+        "width": 1080,
+        "height": 1350,
+        "bytes": 2325901,
+        "mode": "RGB",
+        "sha256": "c0ef3bf3f025e4b35f63b5f35c2d2bc5452c9d11df3290256c32291492957cf5",
+        "ocr_engine": "tesseract chi_tra+eng (Vision runtime unavailable)",
+        "ocr_title": {
+          "box_bottom_left_normalized": {
+            "height": 0.05925925925925926,
+            "width": 0.6537037037037037,
+            "x": 0.17407407407407408,
+            "y": 0.8740740740740741
+          },
+          "box_top_left_normalized": {
+            "height": 0.05925925925925926,
+            "width": 0.6537037037037037,
+            "x": 0.17407407407407408,
+            "y": 0.06666666666666667
+          },
+          "confidence": 0.832376711,
+          "text": "我:退衣服,又買條圍巾。"
+        },
+        "headline_match_ignoring_punctuation": true,
+        "left_margin_px": 188,
+        "right_margin_px": 186,
+        "top_margin_px": 90
+      },
+      {
+        "path": "assets/2026-12-02_2030_deadpan_joke_02.png",
+        "format": "PNG",
+        "width": 1080,
+        "height": 1350,
+        "bytes": 2212329,
+        "mode": "RGB",
+        "sha256": "848146346f66d18888f435dccb334dfbf53c9c37773215cea3dc0ecd5e90fab7",
+        "ocr_engine": "tesseract chi_tra+eng (Vision runtime unavailable)",
+        "ocr_title": {
+          "box_bottom_left_normalized": {
+            "height": 0.05851851851851852,
+            "width": 0.7833333333333333,
+            "x": 0.1175925925925926,
+            "y": 0.857037037037037
+          },
+          "box_top_left_normalized": {
+            "height": 0.05851851851851852,
+            "width": 0.7833333333333333,
+            "x": 0.1175925925925926,
+            "y": 0.08444444444444445
+          },
+          "confidence": 0.9303750723076922,
+          "text": "我:退款還沒收,就先挑顏色。"
+        },
+        "headline_match_ignoring_punctuation": true,
+        "left_margin_px": 127,
+        "right_margin_px": 107,
+        "top_margin_px": 114
+      },
+      {
+        "path": "assets/2026-12-02_2030_deadpan_joke_03.png",
+        "format": "PNG",
+        "width": 1080,
+        "height": 1350,
+        "bytes": 2203569,
+        "mode": "RGB",
+        "sha256": "4c7e497c520f722fee25d7dce59b27488923eca61087cc0948c89b00377a8f5c",
+        "ocr_engine": "tesseract chi_tra+eng (Vision runtime unavailable)",
+        "ocr_title": {
+          "box_bottom_left_normalized": {
+            "height": 0.047407407407407405,
+            "width": 0.35648148148148145,
+            "x": 0.3175925925925926,
+            "y": 0.8814814814814815
+          },
+          "box_top_left_normalized": {
+            "height": 0.047407407407407405,
+            "width": 0.35648148148148145,
+            "x": 0.3175925925925926,
+            "y": 0.07111111111111111
+          },
+          "confidence": 0.7955663742857143,
+          "text": "貓:你缺圍巾?"
+        },
+        "headline_match_ignoring_punctuation": true,
+        "left_margin_px": 343,
+        "right_margin_px": 352,
+        "top_margin_px": 96
+      },
+      {
+        "path": "assets/2026-12-02_2030_deadpan_joke_04.png",
+        "format": "PNG",
+        "width": 1080,
+        "height": 1350,
+        "bytes": 2061898,
+        "mode": "RGB",
+        "sha256": "3b8a92af4db9e4edc15a91f08a974c7de171782fa7fa682e9f34d482daa66f7d",
+        "ocr_engine": "tesseract chi_tra+eng (Vision runtime unavailable)",
+        "ocr_title": {
+          "box_bottom_left_normalized": {
+            "height": 0.05925925925925926,
+            "width": 0.7453703703703703,
+            "x": 0.13796296296296295,
+            "y": 0.8577777777777778
+          },
+          "box_top_left_normalized": {
+            "height": 0.05925925925925926,
+            "width": 0.7453703703703703,
+            "x": 0.13796296296296295,
+            "y": 0.08296296296296296
+          },
+          "confidence": 0.8855775341666667,
+          "text": "我:不缺,怕店員白忙一場。"
+        },
+        "headline_match_ignoring_punctuation": true,
+        "left_margin_px": 149,
+        "right_margin_px": 126,
+        "top_margin_px": 112
+      },
+      {
+        "path": "assets/2026-12-02_2030_deadpan_joke_05.png",
+        "format": "PNG",
+        "width": 1080,
+        "height": 1350,
+        "bytes": 2190895,
+        "mode": "RGB",
+        "sha256": "4f176f3839c5fe9d88b58b34ade8a9ad3846cb34abf5ad48405a5d20286dfcdd",
+        "ocr_engine": "tesseract chi_tra+eng (Vision runtime unavailable)",
+        "ocr_title": {
+          "box_bottom_left_normalized": {
+            "height": 0.06,
+            "width": 0.775,
+            "x": 0.11851851851851852,
+            "y": 0.8562962962962963
+          },
+          "box_top_left_normalized": {
+            "height": 0.06,
+            "width": 0.775,
+            "x": 0.11851851851851852,
+            "y": 0.0837037037037037
+          },
+          "confidence": 0.9181852863636364,
+          "text": "貓:這條圍巾,是退貨手續費。"
+        },
+        "headline_match_ignoring_punctuation": true,
+        "left_margin_px": 128,
+        "right_margin_px": 115,
+        "top_margin_px": 113
+      }
+    ]
+  },
+  "published": false,
+  "git_push_performed": false,
+  "publish_format": "reel",
+  "video_path": "assets/2026-12-02_2030_deadpan_joke_reel.mp4",
+  "motion_style": "mini_clown_2_5d_v1",
+  "reel_seconds": 30,
+  "page_durations": [
+    5.0,
+    6.333,
+    6.333,
+    6.333,
+    6.0
+  ]
+}
