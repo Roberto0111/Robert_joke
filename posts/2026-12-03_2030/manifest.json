@@ -12,7 +12,7 @@
   ],
   "caption_path": "captions/2026-12-03_2030_deadpan_joke.md",
   "prompt_path": "prompts/2026-12-03_2030_generation_prompt.md",
-  "status": "generated",
+  "status": "published",
   "story_lines": [
     "貓：蛋糕在，你啃吐司？",
     "我：刀拿了三次，又放回去。",
@@ -277,5 +277,9 @@
     6.333,
     6.333,
     6.0
-  ]
+  ],
+  "instagram_media_id": "17896398444685512",
+  "instagram_story_media_id": "17958904056317199",
+  "instagram_story_status": "published",
+  "published_at": "2026-12-03T20:53:48"
 }
