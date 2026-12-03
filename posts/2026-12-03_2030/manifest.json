@@ -1,0 +1,281 @@
+{
+  "run_id": "2026-12-03_2030",
+  "content_mode": "life_dialogue",
+  "mood": "comic",
+  "topic": "假日蛋糕做漂亮了，捨不得切而啃吐司",
+  "image_paths": [
+    "assets/2026-12-03_2030_deadpan_joke_01.png",
+    "assets/2026-12-03_2030_deadpan_joke_02.png",
+    "assets/2026-12-03_2030_deadpan_joke_03.png",
+    "assets/2026-12-03_2030_deadpan_joke_04.png",
+    "assets/2026-12-03_2030_deadpan_joke_05.png"
+  ],
+  "caption_path": "captions/2026-12-03_2030_deadpan_joke.md",
+  "prompt_path": "prompts/2026-12-03_2030_generation_prompt.md",
+  "status": "generated",
+  "story_lines": [
+    "貓：蛋糕在，你啃吐司？",
+    "我：刀拿了三次，又放回去。",
+    "貓：你不是說想吃蛋糕？",
+    "我：難得做漂亮，切了好可惜。",
+    "貓：你烤了蛋糕，卻想養盆花。"
+  ],
+  "growth_experiment": {
+    "id": "organic_v4_action_scale_20261120_explore",
+    "label": "首格動作中近景（免費探索，非優勝）",
+    "hook_style": "第一格直接是貓對眼前動作的吐槽或追問；含說話者最多16字，具體到能看見矛盾，不先講道理。首格只改取景尺度：Roberto的臉、正在做事的手、關鍵道具與賓士貓表情作中近景，占去大半畫面，減少無關空白；完整首句仍清楚，不裁掉貓或關鍵動作。其餘四頁、首句說話者既有輪替、題材輪替、五頁30秒與音樂時段不變。",
+    "topic_pillar": "休息：假日、興趣與對自己的要求",
+    "conclusion_style": "貓一句話翻轉前面場景；自然有餘味即可，不硬塞教訓或制式判斷問句",
+    "cta_style": "用故事最後一句收尾；不索取留言、按讚、分享或收藏",
+    "reel_seconds": 30,
+    "cycle_id": "organic_v4_action_scale_20261120",
+    "scheduled_for": "2026-12-03",
+    "review_on": "2026-12-04",
+    "checkpoint_on": "2026-11-24",
+    "status": "free_exploration_not_winner",
+    "hypothesis": "只改首格動作取景尺度；與舊期僅描述性比較，故事不同不能歸因。",
+    "decision_rule": "同齡72–96小時至少5篇、觸及200；分享收藏為0不得稱勝出。12/18硬期限重新決定去留，不自動加權或付費。",
+    "speaker_rotation": "貓先戳破一句",
+    "starts_on": "2026-11-20",
+    "decision_deadline": "2026-12-18"
+  },
+  "reel_target_seconds": 30,
+  "suggested_page_durations_seconds": [
+    5,
+    6.333,
+    6.333,
+    6.333,
+    6
+  ],
+  "timing_note": "沿用 scripts/run_daily_pipeline.py reel_timing 的既有30秒配置；四捨五入總和29.999秒，非新增實驗變因。",
+  "music_profile": "playful_clown_instrumental_v1",
+  "soundtrack_profile": "playful_clown_instrumental_v1",
+  "mood_reason": "可見的自我打臉：親手做出想吃的蛋糕，卻保護奶油花而啃吐司；貓把保存食物的姿態翻為養花。",
+  "soundtrack_reason": "既有原創俏皮撥弦、短促低音與木魚適合放刀、護蛋糕與貓冷吐槽；維持音樂時段，不加旁白。",
+  "media_scope": "carousel stills only; downstream timing/music metadata; no reel/audio generated",
+  "generation_method": "built-in image_gen; sips only for output dimension normalization",
+  "generation_sources": [
+    "/Users/roberto/.codex/generated_images/01a23be3-bc66-7b03-a53d-cfa6a06fd905/exec-40ad46d4-37a7-4908-9677-9f59521c4a7a.png",
+    "/Users/roberto/.codex/generated_images/01a23be3-bc66-7b03-a53d-cfa6a06fd905/exec-43fe2a97-6a0c-4548-9c06-defd0a72cf7c.png",
+    "/Users/roberto/.codex/generated_images/01a23be3-bc66-7b03-a53d-cfa6a06fd905/exec-0305c81f-6301-4942-b377-069fc6335ea8.png",
+    "/Users/roberto/.codex/generated_images/01a23be3-bc66-7b03-a53d-cfa6a06fd905/exec-fa40a62f-4f61-4fae-85b7-d776b724f9d0.png",
+    "/Users/roberto/.codex/generated_images/01a23be3-bc66-7b03-a53d-cfa6a06fd905/exec-d64dbbae-0749-419e-8090-bdc4a9fe181c.png"
+  ],
+  "generation_calls": 9,
+  "final_deliverable_image_count": 5,
+  "reference_study_status": "unavailable; original five-beat fallback documented, no fabricated source analysis",
+  "likeness_reference": "assets/main_character_reference.jpg",
+  "trend_used": false,
+  "editorial_decision": {
+    "assigned_topic": "休息：假日、興趣與對自己的要求",
+    "assigned_hook_arm": "貓先戳破＋首格動作中近景",
+    "audience_dilemma": "作品成功後怕消耗漂亮成果，阻止自己享用。",
+    "visible_first_frame_action": "手把吐司送嘴，另一手護著完整奶油花蛋糕；臉、手、蛋糕與賓士貓表情中近景同框。",
+    "payoff_mechanism": "將可食用的成功蛋糕重新解讀成想永久養護的盆花；圖中不出現真正花盆。",
+    "specific_sharing_hypothesis": "手作做成功反而捨不得吃或使用的朋友；此為編輯假設，未量測。",
+    "difference_from_latest_20": "成功後不敢消耗自己的成果；區別於吉他犯錯重來、接龍求勝、替爸爸完成拼圖拿走他人過程；家中烘焙桌與護蛋糕／推空盤演出。"
+  },
+  "validation": {
+    "image_count": 5,
+    "dimensions": [
+      1080,
+      1350
+    ],
+    "opening_line_character_count": 11,
+    "caption_hashtags": [
+      "#人生對話",
+      "#假日烘焙",
+      "#興趣日常",
+      "#捨不得吃"
+    ],
+    "caption_ends_with_final_story_line": true,
+    "candidate_count": 13,
+    "distinct_candidate_direction_count": 12,
+    "nonworkplace_candidate_count": 13,
+    "selected_candidate_score": 19,
+    "scores_are_editorial_hypotheses": true,
+    "latest_20_generated_runs": "2026-12-02 plus 2026-11-30 through 2026-11-12",
+    "additional_draft_reviewed": "2026-12-01",
+    "text_manually_verified": true,
+    "ocr_titles_match_count": 3,
+    "ocr_note": "Final OCR matches pages2,3,5. Pages1,4 have OCR recognition/segmentation errors, but intended text is visually correct. Root inspected all generated final pages; independent reviewer inspected all five before last pages4/5 typography reduction, then root verified revised4/5. OCR is supplementary.",
+    "consistent_characters_and_wardrobe": true,
+    "cat_present_all_pages": true,
+    "one_scene_per_image": true,
+    "no_text_over_faces": true,
+    "first_page_action_medium_close": true,
+    "later_pages_wider": true,
+    "minor_continuity_note": "Page3 toast rests on a napkin and plate changes position; edible cake, toast bite, knife and character identity remain consistent.",
+    "read_aloud_check": "Natural spoken cadence reviewed in text; macOS say attempted but reported sandbox extension failure; audible playback not verified.",
+    "images": [
+      {
+        "path": "assets/2026-12-03_2030_deadpan_joke_01.png",
+        "format": "PNG",
+        "width": 1080,
+        "height": 1350,
+        "mode": "RGB",
+        "bytes": 2336425,
+        "sha256": "a41f3841fd998d6e41bc1ee92e91abc5759ed2253e917ff842c8cc4afbe272f5",
+        "ocr_title": "貓:語詞你啃吐司?",
+        "headline_match_ignoring_punctuation": false,
+        "title_box": [
+          191,
+          85,
+          911,
+          215
+        ],
+        "safe_margins_px": {
+          "left": 192,
+          "right": 174,
+          "top": 89
+        },
+        "ocr_engine": "Tesseract chi_tra+eng --psm 11, actual title region top<220 px",
+        "actual_ink_title_box": [
+          192,
+          89,
+          906,
+          152
+        ],
+        "manual_title": "貓：蛋糕在，你啃吐司？",
+        "manual_title_exact_match": true
+      },
+      {
+        "path": "assets/2026-12-03_2030_deadpan_joke_02.png",
+        "format": "PNG",
+        "width": 1080,
+        "height": 1350,
+        "mode": "RGB",
+        "bytes": 2277904,
+        "sha256": "3aea49350c88b5db925c85b10a5b76ae81e3532348cf4564f20c2ae15cba568d",
+        "ocr_title": "我:刀拿了三次,又放回去。",
+        "headline_match_ignoring_punctuation": true,
+        "title_box": [
+          108,
+          80,
+          981,
+          166
+        ],
+        "safe_margins_px": {
+          "left": 108,
+          "right": 101,
+          "top": 91
+        },
+        "ocr_engine": "Tesseract chi_tra+eng --psm 11, actual title region top<220 px",
+        "actual_ink_title_box": [
+          108,
+          91,
+          979,
+          158
+        ],
+        "manual_title": "我：刀拿了三次，又放回去。",
+        "manual_title_exact_match": true
+      },
+      {
+        "path": "assets/2026-12-03_2030_deadpan_joke_03.png",
+        "format": "PNG",
+        "width": 1080,
+        "height": 1350,
+        "mode": "RGB",
+        "bytes": 2260740,
+        "sha256": "1035f27848eec1da438c8aba6b2340f4bbdd9d32950e00fa46dc2b8667ec2bf8",
+        "ocr_title": "貓:你不是說想吃蛋糕?",
+        "headline_match_ignoring_punctuation": true,
+        "title_box": [
+          158,
+          85,
+          941,
+          183
+        ],
+        "safe_margins_px": {
+          "left": 159,
+          "right": 139,
+          "top": 90
+        },
+        "ocr_engine": "Tesseract chi_tra+eng --psm 11, actual title region top<220 px",
+        "actual_ink_title_box": [
+          159,
+          90,
+          941,
+          156
+        ],
+        "manual_title": "貓：你不是說想吃蛋糕？",
+        "manual_title_exact_match": true
+      },
+      {
+        "path": "assets/2026-12-03_2030_deadpan_joke_04.png",
+        "format": "PNG",
+        "width": 1080,
+        "height": 1350,
+        "mode": "RGB",
+        "bytes": 2082755,
+        "sha256": "47b2f30d4e7317e615104998856c6ecf2ce6690806947c95a760289dbc677e85",
+        "ocr_title": "我:難得做漂[=]gu9切了好可羿。",
+        "headline_match_ignoring_punctuation": false,
+        "title_box": [
+          98,
+          87,
+          1003,
+          181
+        ],
+        "safe_margins_px": {
+          "left": 191,
+          "right": 173,
+          "top": 98
+        },
+        "ocr_engine": "Tesseract chi_tra+eng --psm 11, actual title region top<220 px",
+        "actual_ink_title_box": [
+          191,
+          98,
+          907,
+          146
+        ],
+        "manual_title": "我：難得做漂亮，切了好可惜。",
+        "manual_title_exact_match": true
+      },
+      {
+        "path": "assets/2026-12-03_2030_deadpan_joke_05.png",
+        "format": "PNG",
+        "width": 1080,
+        "height": 1350,
+        "mode": "RGB",
+        "bytes": 2062922,
+        "sha256": "9af3050ec474b5c05754fb5274e8f4e6f583025aa5b577e67a587712429e0277",
+        "ocr_title": "貓:你烤了蛋糕,卻想養盆花。",
+        "headline_match_ignoring_punctuation": true,
+        "title_box": [
+          80,
+          82,
+          1022,
+          176
+        ],
+        "safe_margins_px": {
+          "left": 160,
+          "right": 142,
+          "top": 95
+        },
+        "ocr_engine": "Tesseract chi_tra+eng --psm 11, actual title region top<220 px",
+        "actual_ink_title_box": [
+          160,
+          95,
+          938,
+          142
+        ],
+        "manual_title": "貓：你烤了蛋糕，卻想養盆花。",
+        "manual_title_exact_match": true
+      }
+    ]
+  },
+  "published": false,
+  "git_push_performed": false,
+  "publish_format": "reel",
+  "video_path": "assets/2026-12-03_2030_deadpan_joke_reel.mp4",
+  "motion_style": "mini_clown_2_5d_v1",
+  "reel_seconds": 30,
+  "page_durations": [
+    5.0,
+    6.333,
+    6.333,
+    6.333,
+    6.0
+  ]
+}
