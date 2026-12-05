@@ -12,7 +12,7 @@
   ],
   "caption_path": "captions/2026-12-05_2030_deadpan_joke.md",
   "prompt_path": "prompts/2026-12-05_2030_generation_prompt.md",
-  "status": "generated",
+  "status": "published",
   "story_lines": [
     "貓：假約會，還要借我的爪？",
     "我：只拍袖口，就看不出來。",
@@ -278,5 +278,9 @@
     6.333,
     6.333,
     6.0
-  ]
+  ],
+  "instagram_media_id": "18150412018680788",
+  "instagram_story_media_id": "17939551464410134",
+  "instagram_story_status": "published",
+  "published_at": "2026-12-05T20:48:40"
 }
