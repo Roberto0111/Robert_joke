@@ -1,0 +1,282 @@
+{
+  "run_id": "2026-12-05_2030",
+  "content_mode": "life_dialogue",
+  "mood": "comic",
+  "topic": "群組都在放閃，借貓爪假裝有人陪吃飯",
+  "image_paths": [
+    "assets/2026-12-05_2030_deadpan_joke_01.png",
+    "assets/2026-12-05_2030_deadpan_joke_02.png",
+    "assets/2026-12-05_2030_deadpan_joke_03.png",
+    "assets/2026-12-05_2030_deadpan_joke_04.png",
+    "assets/2026-12-05_2030_deadpan_joke_05.png"
+  ],
+  "caption_path": "captions/2026-12-05_2030_deadpan_joke.md",
+  "prompt_path": "prompts/2026-12-05_2030_generation_prompt.md",
+  "status": "generated",
+  "story_lines": [
+    "貓：假約會，還要借我的爪？",
+    "我：只拍袖口，就看不出來。",
+    "貓：你不是說單身很自在？",
+    "我：群組只剩我沒放閃了。",
+    "貓：罐罐加倍，我才續約。"
+  ],
+  "growth_experiment": {
+    "id": "organic_v4_action_scale_20261120_explore",
+    "label": "首格動作中近景（免費探索，非優勝）",
+    "hook_style": "第一格直接是貓對眼前動作的吐槽或追問；含說話者最多16字，具體到能看見矛盾，不先講道理。首格只改取景尺度：Roberto的臉、正在做事的手、關鍵道具與賓士貓表情作中近景，占去大半畫面，減少無關空白；完整首句仍清楚，不裁掉貓或關鍵動作。其餘四頁、首句說話者既有輪替、題材輪替、五頁30秒與音樂時段不變。",
+    "topic_pillar": "數位生活：已讀、群組與社交比較",
+    "conclusion_style": "貓一句話翻轉前面場景；自然有餘味即可，不硬塞教訓或制式判斷問句",
+    "cta_style": "用故事最後一句收尾；不索取留言、按讚、分享或收藏",
+    "reel_seconds": 30,
+    "cycle_id": "organic_v4_action_scale_20261120",
+    "scheduled_for": "2026-12-05",
+    "review_on": "2026-12-04",
+    "checkpoint_on": "2026-11-24",
+    "status": "free_exploration_not_winner",
+    "hypothesis": "只改首格動作取景尺度；與舊期僅描述性比較，故事不同不能歸因。",
+    "decision_rule": "同齡72–96小時至少5篇、觸及200；分享收藏為0不得稱勝出。12/18硬期限重新決定去留，不自動加權或付費。",
+    "speaker_rotation": "貓先戳破一句",
+    "starts_on": "2026-11-20",
+    "decision_deadline": "2026-12-18"
+  },
+  "reel_target_seconds": 30,
+  "suggested_page_durations_seconds": [
+    5,
+    6.333,
+    6.333,
+    6.333,
+    6
+  ],
+  "timing_note": "沿用 scripts/run_daily_pipeline.py 的30秒五頁時段；顯示小數合計29.999秒源自四捨五入。未生成Reel。",
+  "music_profile": "playful_clown_instrumental_v1",
+  "soundtrack_profile": "playful_clown_instrumental_v1",
+  "mood_reason": "用空袖口與貓爪演出假約會的荒謬，最後貓主動提高演出報酬，將社交比較翻成需要維持的付費演出。",
+  "soundtrack_reason": "既有原創俏皮撥弦、短促低音與木魚節奏配合套袖、取景和貓開價的乾冷停頓；音樂時段不變，無旁白。",
+  "media_scope": "carousel stills only; downstream timing and music metadata; no reel or audio generated",
+  "generation_method": "built-in image_gen; sips only for dimension normalization",
+  "generation_sources": [
+    "/Users/roberto/.codex/generated_images/01a2462f-fbf3-7b31-bb15-ae81c78116ab/exec-d1b58a0c-a0ea-4dd3-9df8-f45bdbd2a40f.png",
+    "/Users/roberto/.codex/generated_images/01a2462f-fbf3-7b31-bb15-ae81c78116ab/exec-b534e6f0-aa32-4af4-8228-f3599c67e9b2.png",
+    "/Users/roberto/.codex/generated_images/01a2462f-fbf3-7b31-bb15-ae81c78116ab/exec-20b91cf6-8552-412f-8f3c-fce59d90a721.png",
+    "/Users/roberto/.codex/generated_images/01a2462f-fbf3-7b31-bb15-ae81c78116ab/exec-af8eb097-238a-4cf2-9b36-3529552e5108.png",
+    "/Users/roberto/.codex/generated_images/01a2462f-fbf3-7b31-bb15-ae81c78116ab/exec-bed8828e-35af-4170-8261-90940a26e2cc.png"
+  ],
+  "generation_calls": 6,
+  "final_deliverable_image_count": 5,
+  "reference_study_status": "unavailable; original five-beat fallback documented without fabricated source analysis",
+  "likeness_reference": "assets/main_character_reference.jpg",
+  "trend_used": false,
+  "editorial_decision": {
+    "assigned_topic": "數位生活：已讀、群組與社交比較",
+    "assigned_hook_arm": "貓先戳破＋首格動作中近景",
+    "audience_dilemma": "嘴上說單身自在，看到群組都在放閃，仍想補一張自己也有人陪的證據。",
+    "visible_first_frame_action": "Roberto把寬鬆備用襯衫袖口套上賓士貓前爪；臉、手、貓表情和空袖口中近景同框，桌上兩份義大利麵與手機腳架證明假約會。",
+    "payoff_mechanism": "貓抽回爪、扣住手機、要求第二罐才續約，從配合演出的道具變成能談條件的夥伴。",
+    "specific_sharing_hypothesis": "常被群組雙人晚餐照包圍、嘴上卻說單身自在的朋友；這是創作假設，未量測。",
+    "difference_from_latest_20": "與11/21藏衣物拍整齊客廳不同：本篇發明陪伴者，讓貓提高演出成本；不猜其他照片的畫外代價。也避開邀約截圖解讀、戒滑群打卡及假喜好。"
+  },
+  "validation": {
+    "image_count": 5,
+    "dimensions": [
+      1080,
+      1350
+    ],
+    "opening_line_character_count": 13,
+    "caption_hashtags": [
+      "#人生對話",
+      "#數位生活",
+      "#社交比較",
+      "#單身日常"
+    ],
+    "caption_ends_with_final_story_line": true,
+    "candidate_count": 13,
+    "nonworkplace_candidate_count": 13,
+    "selected_candidate_score": 19,
+    "scores_are_editorial_hypotheses": true,
+    "latest_20_generated_runs": [
+      "2026-12-04_2030",
+      "2026-12-03_2030",
+      "2026-12-02_2030",
+      "2026-11-30_2030",
+      "2026-11-29_2030",
+      "2026-11-28_2030",
+      "2026-11-27_2030",
+      "2026-11-26_2030",
+      "2026-11-25_2030",
+      "2026-11-24_2030",
+      "2026-11-23_2030",
+      "2026-11-22_2030",
+      "2026-11-21_2030",
+      "2026-11-20_2030",
+      "2026-11-19_2030",
+      "2026-11-18_2030",
+      "2026-11-17_2030",
+      "2026-11-16_2030",
+      "2026-11-15_2030",
+      "2026-11-14_2030"
+    ],
+    "additional_draft_reviewed": "2026-12-01",
+    "text_manually_verified": true,
+    "independent_visual_review": "PASS on all five final PNGs",
+    "ocr_titles_match_count": 4,
+    "ocr_note": "Pages2–5 Han characters match. Page1 OCR misrecognizes several glyphs; two visual reviews confirm exact headline and punctuation.",
+    "consistent_characters_and_wardrobe": true,
+    "cat_present_all_pages": true,
+    "one_scene_per_image": true,
+    "no_text_over_faces": true,
+    "first_page_action_medium_close": true,
+    "later_pages_wider": true,
+    "minor_continuity_note": "Illustrated tripod mount detail varies slightly; phone is intentionally removed in page4 and flat under cat paw in page5.",
+    "read_aloud_check": "Independent spoken-cadence editorial review passed before drawing. macOS say attempted with sandbox warning and only4096-byte output; audible playback not verified.",
+    "images": [
+      {
+        "path": "assets/2026-12-05_2030_deadpan_joke_01.png",
+        "format": "PNG",
+        "size": [
+          1080,
+          1350
+        ],
+        "mode": "RGB",
+        "bytes": 2435898,
+        "sha256": "0f3295eb46240f10babc79f2527d3b936a9cfa362c8375aabfe7b17f6a29703b",
+        "ocr_title": "9:pag還要億我的爪?",
+        "ocr_exact_hanzi_match": false,
+        "manual_title": "貓：假約會，還要借我的爪？",
+        "manual_title_exact_match": true,
+        "headline_ink_box": [
+          173,
+          86,
+          907,
+          143
+        ],
+        "safe_margins_px": {
+          "left": 173,
+          "right": 173,
+          "top": 86
+        },
+        "ocr_engine": "Tesseract chi_tra+eng --psm 11; headline words top<180px"
+      },
+      {
+        "path": "assets/2026-12-05_2030_deadpan_joke_02.png",
+        "format": "PNG",
+        "size": [
+          1080,
+          1350
+        ],
+        "mode": "RGB",
+        "bytes": 2370056,
+        "sha256": "dbbdeb559e45d697cd8c44bc18e1f44a7afe43789d3389d9ec96f00339a0db8b",
+        "ocr_title": "我:只拍袖口,就看不出來。",
+        "ocr_exact_hanzi_match": true,
+        "manual_title": "我：只拍袖口，就看不出來。",
+        "manual_title_exact_match": true,
+        "headline_ink_box": [
+          194,
+          86,
+          915,
+          142
+        ],
+        "safe_margins_px": {
+          "left": 194,
+          "right": 165,
+          "top": 86
+        },
+        "ocr_engine": "Tesseract chi_tra+eng --psm 11; headline words top<180px"
+      },
+      {
+        "path": "assets/2026-12-05_2030_deadpan_joke_03.png",
+        "format": "PNG",
+        "size": [
+          1080,
+          1350
+        ],
+        "mode": "RGB",
+        "bytes": 2359484,
+        "sha256": "186440eccd94daa5c2bab837490d8d0b4615d449bd96bbc81b47b4a3b53fc898",
+        "ocr_title": "貓:你不是說單身很自在?",
+        "ocr_exact_hanzi_match": true,
+        "manual_title": "貓：你不是說單身很自在？",
+        "manual_title_exact_match": true,
+        "headline_ink_box": [
+          198,
+          101,
+          903,
+          156
+        ],
+        "safe_margins_px": {
+          "left": 198,
+          "right": 177,
+          "top": 101
+        },
+        "ocr_engine": "Tesseract chi_tra+eng --psm 11; headline words top<180px"
+      },
+      {
+        "path": "assets/2026-12-05_2030_deadpan_joke_04.png",
+        "format": "PNG",
+        "size": [
+          1080,
+          1350
+        ],
+        "mode": "RGB",
+        "bytes": 2390449,
+        "sha256": "2a370925bb60be11117ca351ebe017b3b837be5f6f5b60d4791081bffc03ed21",
+        "ocr_title": "我:群組只剩我沒放閃了。",
+        "ocr_exact_hanzi_match": true,
+        "manual_title": "我：群組只剩我沒放閃了。",
+        "manual_title_exact_match": true,
+        "headline_ink_box": [
+          193,
+          88,
+          899,
+          143
+        ],
+        "safe_margins_px": {
+          "left": 193,
+          "right": 181,
+          "top": 88
+        },
+        "ocr_engine": "Tesseract chi_tra+eng --psm 11; headline words top<180px"
+      },
+      {
+        "path": "assets/2026-12-05_2030_deadpan_joke_05.png",
+        "format": "PNG",
+        "size": [
+          1080,
+          1350
+        ],
+        "mode": "RGB",
+        "bytes": 2423063,
+        "sha256": "285c2aaf749ddc0dc343ca0692a0bb82f648fb42942a6d3581f74a266fbe0a5c",
+        "ocr_title": "貓:罐罐加倍,我才續約。",
+        "ocr_exact_hanzi_match": true,
+        "manual_title": "貓：罐罐加倍，我才續約。",
+        "manual_title_exact_match": true,
+        "headline_ink_box": [
+          210,
+          86,
+          889,
+          142
+        ],
+        "safe_margins_px": {
+          "left": 210,
+          "right": 191,
+          "top": 86
+        },
+        "ocr_engine": "Tesseract chi_tra+eng --psm 11; headline words top<180px"
+      }
+    ]
+  },
+  "published": false,
+  "git_push_performed": false,
+  "publish_format": "reel",
+  "video_path": "assets/2026-12-05_2030_deadpan_joke_reel.mp4",
+  "motion_style": "mini_clown_2_5d_v1",
+  "reel_seconds": 30,
+  "page_durations": [
+    5.0,
+    6.333,
+    6.333,
+    6.333,
+    6.0
+  ]
+}
