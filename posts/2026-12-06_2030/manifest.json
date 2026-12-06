@@ -1,0 +1,296 @@
+{
+  "run_id": "2026-12-06_2030",
+  "content_mode": "life_dialogue",
+  "mood": "heavy",
+  "topic": "先買不能退的母子旅行，讓拒絕變成浪費",
+  "image_paths": [
+    "assets/2026-12-06_2030_deadpan_joke_01.png",
+    "assets/2026-12-06_2030_deadpan_joke_02.png",
+    "assets/2026-12-06_2030_deadpan_joke_03.png",
+    "assets/2026-12-06_2030_deadpan_joke_04.png",
+    "assets/2026-12-06_2030_deadpan_joke_05.png"
+  ],
+  "caption_path": "captions/2026-12-06_2030_deadpan_joke.md",
+  "prompt_path": "prompts/2026-12-06_2030_generation_prompt.md",
+  "status": "generated",
+  "story_lines": [
+    "我：還沒問媽，先買兩張票。",
+    "我：飯店也訂不能退的。",
+    "貓：她不想去呢？",
+    "我：錢都付了，她總會陪我吧。",
+    "貓：她還沒答應，拒絕就算浪費了。"
+  ],
+  "growth_experiment": {
+    "id": "organic_v4_action_scale_20261120_explore",
+    "label": "首格動作中近景（免費探索，非優勝）",
+    "hook_style": "第一格直接是Roberto坦白自己正在做的尷尬選擇；含說話者最多16字，具體到能看見矛盾，不先講道理。首格只改取景尺度：Roberto的臉、正在做事的手、關鍵道具與賓士貓表情作中近景，占去大半畫面，減少無關空白；完整首句仍清楚，不裁掉貓或關鍵動作。其餘四頁、首句說話者既有輪替、題材輪替、五頁30秒與音樂時段不變。",
+    "topic_pillar": "家庭：關心與替別人做決定的界線",
+    "conclusion_style": "貓一句話翻轉前面場景；自然有餘味即可，不硬塞教訓或制式判斷問句",
+    "cta_style": "用故事最後一句收尾；不索取留言、按讚、分享或收藏",
+    "reel_seconds": 30,
+    "cycle_id": "organic_v4_action_scale_20261120",
+    "scheduled_for": "2026-12-06",
+    "review_on": "2026-12-04",
+    "checkpoint_on": "2026-11-24",
+    "status": "free_exploration_not_winner",
+    "hypothesis": "只改首格動作取景尺度；與舊期僅描述性比較，故事不同不能歸因。",
+    "decision_rule": "同齡72–96小時至少5篇、觸及200；分享收藏為0不得稱勝出。12/18硬期限重新決定去留，不自動加權或付費。",
+    "speaker_rotation": "Roberto先自曝一句",
+    "starts_on": "2026-11-20",
+    "decision_deadline": "2026-12-18"
+  },
+  "reel_target_seconds": 30,
+  "suggested_page_durations_seconds": [
+    5,
+    6.333,
+    6.333,
+    6.333,
+    6
+  ],
+  "timing_note": "既有pipeline時段；顯示小數合計29.999秒為四捨五入，原始中段各19/3秒；本次未製作Reel。",
+  "music_profile": "weighty_clown_instrumental_v1",
+  "soundtrack_profile": "weighty_clown_instrumental_v1",
+  "mood_reason": "想要媽媽陪伴卻先付款限制她拒絕的餘地，末句揭露代價，無強塞笑點。",
+  "soundtrack_reason": "沿用原創低音小調、稀疏脈衝與克制鐘聲，保留既有音樂時段與停頓，無旁白。",
+  "media_scope": "five carousel stills; downstream timing/music metadata only; no reel or audio generated",
+  "generation_method": "built-in image_gen; sips dimension normalization only",
+  "generation_sources": [
+    "/Users/roberto/.codex/generated_images/01a24b56-36e5-7301-9f06-cb4fff64ccf7/exec-ff75a64e-b7a1-46e3-b200-98a7edcbca31.png",
+    "/Users/roberto/.codex/generated_images/01a24b56-36e5-7301-9f06-cb4fff64ccf7/exec-19730fe6-50e9-4f20-a230-d92dcff78a5a.png",
+    "/Users/roberto/.codex/generated_images/01a24b56-36e5-7301-9f06-cb4fff64ccf7/exec-8f529681-d7eb-4c4b-bb29-8014c1c01230.png",
+    "/Users/roberto/.codex/generated_images/01a24b56-36e5-7301-9f06-cb4fff64ccf7/exec-ae245555-f402-41f2-b659-f3fdf8d5a41d.png",
+    "/Users/roberto/.codex/generated_images/01a24b56-36e5-7301-9f06-cb4fff64ccf7/exec-6b804480-eea1-49f7-bec9-563b5f1e98e3.png"
+  ],
+  "generation_calls": 6,
+  "discarded_source": "/Users/roberto/.codex/generated_images/01a24b56-36e5-7301-9f06-cb4fff64ccf7/exec-78ebca3b-6ae8-4ff0-abbf-163d9bdc60f4.png",
+  "discard_reason": "Initial page1 was too realistic and phone displayed screen content on its camera side; regenerated with clean chibi illustration and front screen.",
+  "likeness_reference": "assets/main_character_reference.jpg",
+  "reference_study_status": "unavailable; original five-beat fallback documented without claiming unseen reference analysis",
+  "trend_used": false,
+  "editorial_decision": {
+    "assigned_topic": "家庭：關心與替別人做決定的界線",
+    "assigned_hook_arm": "Roberto先自曝＋首格動作中近景",
+    "audience_dilemma": "想有人陪，先買共同旅行，希望家人不好意思拒絕。",
+    "visible_first_frame_action": "手持兩張已買火車票與準備詢問媽媽的手機；臉、手、票、完整賓士貓佔畫面大半。",
+    "payoff_mechanism": "尚未答應的邀請，已把拒絕變成浪費；付錢成了說不的額外代價。",
+    "specific_sharing_hypothesis": "會先訂全家行程、事後才問要不要的那位家人；只是創作假設。",
+    "difference_from_latest_20": "不同於代答應遛狗的人情轉嫁、追劇索取注意、假約會照片或完成他人拼圖。本篇是自己先承擔不可退款，再希望這筆費用約束對方選擇。"
+  },
+  "validation": {
+    "image_count": 5,
+    "dimensions": [
+      1080,
+      1350
+    ],
+    "opening_line_character_count": 13,
+    "caption_hashtags": [
+      "#人生對話",
+      "#家庭日常",
+      "#關心與界線",
+      "#家庭旅行"
+    ],
+    "caption_ends_with_final_story_line": true,
+    "candidate_count": 13,
+    "nonworkplace_candidate_count": 13,
+    "selected_candidate_score": 18,
+    "scores_are_editorial_hypotheses": true,
+    "latest_20_runs": [
+      "2026-12-05_2030",
+      "2026-12-04_2030",
+      "2026-12-03_2030",
+      "2026-12-02_2030",
+      "2026-12-01_2030",
+      "2026-11-30_2030",
+      "2026-11-29_2030",
+      "2026-11-28_2030",
+      "2026-11-27_2030",
+      "2026-11-26_2030",
+      "2026-11-25_2030",
+      "2026-11-24_2030",
+      "2026-11-23_2030",
+      "2026-11-22_2030",
+      "2026-11-21_2030",
+      "2026-11-20_2030",
+      "2026-11-19_2030",
+      "2026-11-18_2030",
+      "2026-11-17_2030",
+      "2026-11-16_2030"
+    ],
+    "latest_20_note": "12/01 reviewed through caption/prompt despite missing manifest",
+    "ocr_hanzi_match_count": 5,
+    "manual_text_exact": true,
+    "consistent_characters_and_wardrobe": true,
+    "cat_present_all_pages": true,
+    "one_scene_per_image": true,
+    "no_text_over_faces": true,
+    "first_page_action_medium_close": true,
+    "later_pages_wider": true,
+    "read_aloud_check": "Spoken-cadence text review before drawing; macOS say attempted but sandbox warning/4096-byte AIFF prevented verified audible output.",
+    "images": [
+      {
+        "path": "assets/2026-12-06_2030_deadpan_joke_01.png",
+        "size": [
+          1080,
+          1350
+        ],
+        "format": "PNG",
+        "mode": "RGB",
+        "bytes": 1634007,
+        "sha256": "493e7b1242567133a306c88ddbca135aa61430a06d9431cc76ad70d5e28d5a2e",
+        "expected_headline": "我：還沒問媽，先買兩張票。",
+        "ocr_headline": "我:還沒問媽,先買兩張票。",
+        "ocr_hanzi_exact": true,
+        "headline_ink_box": [
+          99,
+          104,
+          994,
+          200
+        ],
+        "generation_source_size": [
+          1122,
+          1402
+        ],
+        "manual_text_exact": true,
+        "safe_margins_px": {
+          "left": 99,
+          "right": 86,
+          "top": 104
+        }
+      },
+      {
+        "path": "assets/2026-12-06_2030_deadpan_joke_02.png",
+        "size": [
+          1080,
+          1350
+        ],
+        "format": "PNG",
+        "mode": "RGB",
+        "bytes": 1977621,
+        "sha256": "aa155c29d5321cf97abc2fb42f493d43e9504b3c16c115234512e2e115974d82",
+        "expected_headline": "我：飯店也訂不能退的。",
+        "ocr_headline": "我:飯店也訂不能退的",
+        "ocr_hanzi_exact": true,
+        "headline_ink_box": [
+          169,
+          108,
+          908,
+          174
+        ],
+        "generation_source_size": [
+          1122,
+          1402
+        ],
+        "manual_text_exact": true,
+        "safe_margins_px": {
+          "left": 169,
+          "right": 172,
+          "top": 108
+        }
+      },
+      {
+        "path": "assets/2026-12-06_2030_deadpan_joke_03.png",
+        "size": [
+          1080,
+          1350
+        ],
+        "format": "PNG",
+        "mode": "RGB",
+        "bytes": 1923064,
+        "sha256": "f1977810cbe441d108d8ed8a49d021d8839273b53915d6a10e6cc3435f5606c4",
+        "expected_headline": "貓：她不想去呢？",
+        "ocr_headline": "貓:她不想去呢?",
+        "ocr_hanzi_exact": true,
+        "headline_ink_box": [
+          246,
+          124,
+          869,
+          189
+        ],
+        "generation_source_size": [
+          1092,
+          1440
+        ],
+        "manual_text_exact": true,
+        "safe_margins_px": {
+          "left": 246,
+          "right": 211,
+          "top": 124
+        }
+      },
+      {
+        "path": "assets/2026-12-06_2030_deadpan_joke_04.png",
+        "size": [
+          1080,
+          1350
+        ],
+        "format": "PNG",
+        "mode": "RGB",
+        "bytes": 1870661,
+        "sha256": "ef82e1279e4bb04fc90076f9bf0ed7a2498dc4c8383190bbfcd2195ad2e7f43a",
+        "expected_headline": "我：錢都付了，她總會陪我吧。",
+        "ocr_headline": "我:錢都付了,她總會陪我吧。",
+        "ocr_hanzi_exact": true,
+        "headline_ink_box": [
+          95,
+          123,
+          1001,
+          210
+        ],
+        "generation_source_size": [
+          1092,
+          1440
+        ],
+        "manual_text_exact": true,
+        "safe_margins_px": {
+          "left": 95,
+          "right": 79,
+          "top": 123
+        }
+      },
+      {
+        "path": "assets/2026-12-06_2030_deadpan_joke_05.png",
+        "size": [
+          1080,
+          1350
+        ],
+        "format": "PNG",
+        "mode": "RGB",
+        "bytes": 1857896,
+        "sha256": "a0ba7f70715fcfadc1f85c300c71220b3d9aab73e46b0dfdec4686dc63e36fb7",
+        "expected_headline": "貓：她還沒答應，拒絕就算浪費了。",
+        "ocr_headline": "貓:她還沒答應,拒絕就算浪費了",
+        "ocr_hanzi_exact": true,
+        "headline_ink_box": [
+          86,
+          121,
+          980,
+          205
+        ],
+        "generation_source_size": [
+          1122,
+          1402
+        ],
+        "manual_text_exact": true,
+        "safe_margins_px": {
+          "left": 86,
+          "right": 100,
+          "top": 121
+        }
+      }
+    ],
+    "independent_visual_review": "PASS: all five final PNGs inspected independently; exact text/punctuation, consistency, full cat/action, safe headline, heavy progression."
+  },
+  "published": false,
+  "git_push_performed": false,
+  "publish_format": "reel",
+  "video_path": "assets/2026-12-06_2030_deadpan_joke_reel.mp4",
+  "motion_style": "mini_clown_2_5d_v1",
+  "reel_seconds": 30,
+  "page_durations": [
+    5.0,
+    6.333,
+    6.333,
+    6.333,
+    6.0
+  ]
+}
