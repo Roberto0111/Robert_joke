@@ -12,7 +12,7 @@
   ],
   "caption_path": "captions/2026-12-06_2030_deadpan_joke.md",
   "prompt_path": "prompts/2026-12-06_2030_generation_prompt.md",
-  "status": "generated",
+  "status": "published",
   "story_lines": [
     "我：還沒問媽，先買兩張票。",
     "我：飯店也訂不能退的。",
@@ -292,5 +292,9 @@
     6.333,
     6.333,
     6.0
-  ]
+  ],
+  "instagram_media_id": "18082332416409042",
+  "instagram_story_media_id": "18117426284601786",
+  "instagram_story_status": "published",
+  "published_at": "2026-12-06T20:47:53"
 }
