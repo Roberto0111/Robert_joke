@@ -12,7 +12,7 @@
   ],
   "caption_path": "captions/2026-12-07_2030_deadpan_joke.md",
   "prompt_path": "prompts/2026-12-07_2030_generation_prompt.md",
-  "status": "generated",
+  "status": "published",
   "dialogue": [
     "貓：電話沒接，先鞠躬？",
     "我：喂，您好，真的很抱歉。",
@@ -253,5 +253,9 @@
     6.333,
     6.333,
     6.0
-  ]
+  ],
+  "instagram_media_id": "18133271674873329",
+  "instagram_story_media_id": "17942326785124123",
+  "instagram_story_status": "published",
+  "published_at": "2026-12-07T20:49:36"
 }
