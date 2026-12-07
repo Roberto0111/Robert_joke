@@ -1,0 +1,257 @@
+{
+  "run_id": "2026-12-07_2030",
+  "content_mode": "life_dialogue",
+  "mood": "comic",
+  "topic": "辦公室電話還沒接，先認錯",
+  "image_paths": [
+    "assets/2026-12-07_2030_deadpan_joke_01.png",
+    "assets/2026-12-07_2030_deadpan_joke_02.png",
+    "assets/2026-12-07_2030_deadpan_joke_03.png",
+    "assets/2026-12-07_2030_deadpan_joke_04.png",
+    "assets/2026-12-07_2030_deadpan_joke_05.png"
+  ],
+  "caption_path": "captions/2026-12-07_2030_deadpan_joke.md",
+  "prompt_path": "prompts/2026-12-07_2030_generation_prompt.md",
+  "status": "generated",
+  "dialogue": [
+    "貓：電話沒接，先鞠躬？",
+    "我：喂，您好，真的很抱歉。",
+    "貓：他有說哪裡出錯嗎？",
+    "我：還沒，先認錯比較不會被罵。",
+    "貓：他只是打錯，你已經認完錯。"
+  ],
+  "growth_experiment": {
+    "id": "organic_v4_action_scale_20261120_explore",
+    "label": "首格動作中近景（免費探索，非優勝）",
+    "hook_style": "第一格直接是貓對眼前動作的吐槽或追問；含說話者最多16字，具體到能看見矛盾，不先講道理。首格只改取景尺度：Roberto的臉、正在做事的手、關鍵道具與賓士貓表情作中近景，占去大半畫面，減少無關空白；完整首句仍清楚，不裁掉貓或關鍵動作。其餘四頁、首句說話者既有輪替、題材輪替、五頁30秒與音樂時段不變。",
+    "topic_pillar": "工作：一個具體日常選擇；不要再寫離職或沉沒成本",
+    "conclusion_style": "貓一句話翻轉前面場景；自然有餘味即可，不硬塞教訓或制式判斷問句",
+    "cta_style": "用故事最後一句收尾；不索取留言、按讚、分享或收藏",
+    "reel_seconds": 30,
+    "cycle_id": "organic_v4_action_scale_20261120",
+    "scheduled_for": "2026-12-07",
+    "review_on": "2026-12-04",
+    "checkpoint_on": "2026-11-24",
+    "status": "free_exploration_not_winner",
+    "hypothesis": "只改首格動作取景尺度；與舊期僅描述性比較，故事不同不能歸因。",
+    "decision_rule": "同齡72–96小時至少5篇、觸及200；分享收藏為0不得稱勝出。12/18硬期限重新決定去留，不自動加權或付費。",
+    "speaker_rotation": "貓先戳破一句",
+    "starts_on": "2026-11-20",
+    "decision_deadline": "2026-12-18"
+  },
+  "reel_target_duration_seconds": 30,
+  "suggested_page_durations_seconds": [
+    5,
+    6,
+    6,
+    6,
+    7
+  ],
+  "soundtrack_profile": "playful_clown_instrumental_v1",
+  "soundtrack_reason": "原創撥弦、短促低音及木魚支撐先鞠躬、尷尬停頓與冷吐槽；既有配樂設定，無旁白。",
+  "reel_generated": false,
+  "audio_generated": false,
+  "reference_study": {
+    "status": "unavailable",
+    "context_path": "posts/2026-12-07_2030/reference_context.txt",
+    "fallback": "原創五拍人生對話；未聲稱看過不可用來源"
+  },
+  "trend_used": false,
+  "generation": {
+    "provider": "built-in image_gen",
+    "use_case": "illustration-story",
+    "calls": 6,
+    "final_images": 5,
+    "likeness_reference": "assets/main_character_reference.jpg",
+    "final_sources": [
+      "/Users/roberto/.codex/generated_images/01a2507d-17ec-7f33-baa5-3a0748642f24/exec-32f206cb-6121-44ec-986c-8b2a629856b0.png",
+      "/Users/roberto/.codex/generated_images/01a2507d-17ec-7f33-baa5-3a0748642f24/exec-d0de5409-be83-499a-ad00-dbda9a6670e0.png",
+      "/Users/roberto/.codex/generated_images/01a2507d-17ec-7f33-baa5-3a0748642f24/exec-62d384f2-a56c-4acd-bba5-10f54309659e.png",
+      "/Users/roberto/.codex/generated_images/01a2507d-17ec-7f33-baa5-3a0748642f24/exec-493bb489-6532-4cfd-8b0d-c1bbf5a87d98.png",
+      "/Users/roberto/.codex/generated_images/01a2507d-17ec-7f33-baa5-3a0748642f24/exec-cfcdbc7b-53d7-48cd-85a7-820e5395a9e0.png"
+    ],
+    "dimension_normalization": "sips only; no local painting/cropping/text overlay"
+  },
+  "editorial_scores": {
+    "relatability": 5,
+    "dialogue_naturalness": 5,
+    "insight": 4,
+    "save_share_hypothesis": 5,
+    "total": 19,
+    "interpretation": "主觀編輯篩選，非成效證據"
+  },
+  "validation": {
+    "image_checks": [
+      {
+        "path": "assets/2026-12-07_2030_deadpan_joke_01.png",
+        "format": "PNG",
+        "size": [
+          1080,
+          1350
+        ],
+        "bytes": 1900591,
+        "sha256": "23397ddbab0aae26b4095eba46b8bcc363650e2bb9f1e1ca774ca011cc1ad935",
+        "expected_headline": "貓：電話沒接，先鞠躬？",
+        "ocr_headline": "貓:電話沒接,先鞠躬?",
+        "ocr_hanzi_exact": true,
+        "headline_ink_box": [
+          103,
+          91,
+          992,
+          163
+        ],
+        "safe_margins_px": {
+          "left": 103,
+          "right": 88,
+          "top": 91
+        },
+        "generation_source_size": [
+          1092,
+          1440
+        ],
+        "manual_text_exact": true
+      },
+      {
+        "path": "assets/2026-12-07_2030_deadpan_joke_02.png",
+        "format": "PNG",
+        "size": [
+          1080,
+          1350
+        ],
+        "bytes": 1391358,
+        "sha256": "bfeaec4cf87cd0aea4afe084826db90919d2310952341735a475d6cac7a55695",
+        "expected_headline": "我：喂，您好，真的很抱歉。",
+        "ocr_headline": "我:喂,您好,真的很抱歉。",
+        "ocr_hanzi_exact": true,
+        "headline_ink_box": [
+          90,
+          93,
+          997,
+          156
+        ],
+        "safe_margins_px": {
+          "left": 90,
+          "right": 83,
+          "top": 93
+        },
+        "generation_source_size": [
+          1092,
+          1440
+        ],
+        "manual_text_exact": true
+      },
+      {
+        "path": "assets/2026-12-07_2030_deadpan_joke_03.png",
+        "format": "PNG",
+        "size": [
+          1080,
+          1350
+        ],
+        "bytes": 1631011,
+        "sha256": "246e4f6802addda96b459f713238754cd9630904f0749a269267c7e9a428841c",
+        "expected_headline": "貓：他有說哪裡出錯嗎？",
+        "ocr_headline": "貓:他有說哪裡出錯嗎?",
+        "ocr_hanzi_exact": true,
+        "headline_ink_box": [
+          132,
+          91,
+          943,
+          157
+        ],
+        "safe_margins_px": {
+          "left": 132,
+          "right": 137,
+          "top": 91
+        },
+        "generation_source_size": [
+          1092,
+          1440
+        ],
+        "manual_text_exact": true
+      },
+      {
+        "path": "assets/2026-12-07_2030_deadpan_joke_04.png",
+        "format": "PNG",
+        "size": [
+          1080,
+          1350
+        ],
+        "bytes": 1599568,
+        "sha256": "80efc6b8c34d05df2f120167731a072c88141c1e60ccdcd3a7f4c39aad3a89db",
+        "expected_headline": "我：還沒，先認錯比較不會被罵。",
+        "ocr_headline": "我:還沒,先認錯比較不會被罵。",
+        "ocr_hanzi_exact": true,
+        "headline_ink_box": [
+          87,
+          93,
+          1007,
+          150
+        ],
+        "safe_margins_px": {
+          "left": 87,
+          "right": 73,
+          "top": 93
+        },
+        "generation_source_size": [
+          1092,
+          1440
+        ],
+        "manual_text_exact": true
+      },
+      {
+        "path": "assets/2026-12-07_2030_deadpan_joke_05.png",
+        "format": "PNG",
+        "size": [
+          1080,
+          1350
+        ],
+        "bytes": 1550769,
+        "sha256": "9c1225435b63b91cb1e7afdaef89e8f2ea60c31ce7d71f39728b52d4fed603c5",
+        "expected_headline": "貓：他只是打錯，你已經認完錯。",
+        "ocr_headline": "貓:他只是打錯,你已經認完錯。",
+        "ocr_hanzi_exact": true,
+        "headline_ink_box": [
+          88,
+          93,
+          1001,
+          150
+        ],
+        "safe_margins_px": {
+          "left": 88,
+          "right": 79,
+          "top": 93
+        },
+        "generation_source_size": [
+          1092,
+          1440
+        ],
+        "manual_text_exact": true
+      }
+    ],
+    "headline_manual_visual_check": "PASS: root reviewed all generated outputs; independent reviewer inspected all five final normalized PNGs and confirmed every Traditional Chinese glyph and punctuation.",
+    "caption_hashtags": [
+      "#人生對話",
+      "#職場日常",
+      "#習慣道歉",
+      "#辦公室電話"
+    ],
+    "first_line_unicode_length": 11,
+    "exact_dialogue_matches_existing_captions": false,
+    "dimensions_normalization": "macOS sips --resampleHeightWidth1350 1080 only; no local painting, cropping or text overlay",
+    "selected_final_images": 5,
+    "generation_calls": 6,
+    "independent_visual_review": "PASS: identity, wardrobe, cat pattern, single scenes, complete key props/cat, P1 close framing and P2–5 wider, bow→answer→cover mouthpiece→admit fear→hang up progression."
+  },
+  "music_profile": "playful_clown_instrumental_v1",
+  "publish_format": "reel",
+  "video_path": "assets/2026-12-07_2030_deadpan_joke_reel.mp4",
+  "motion_style": "mini_clown_2_5d_v1",
+  "reel_seconds": 30,
+  "page_durations": [
+    5.0,
+    6.333,
+    6.333,
+    6.333,
+    6.0
+  ]
+}
