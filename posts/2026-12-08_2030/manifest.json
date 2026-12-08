@@ -12,7 +12,7 @@
   ],
   "caption_path": "captions/2026-12-08_2030_deadpan_joke.md",
   "prompt_path": "prompts/2026-12-08_2030_generation_prompt.md",
-  "status": "generated",
+  "status": "published",
   "dialogue": [
     "我：鑰匙沒用了，還掛回去。",
     "我：朋友早搬到別的城市了。",
@@ -108,5 +108,9 @@
     6.333,
     6.333,
     6.0
-  ]
+  ],
+  "instagram_media_id": "18098931146680575",
+  "instagram_story_media_id": "18343501330274483",
+  "instagram_story_status": "published",
+  "published_at": "2026-12-08T20:48:52"
 }
