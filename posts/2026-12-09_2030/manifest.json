@@ -12,7 +12,7 @@
   ],
   "caption_path": "captions/2026-12-09_2030_deadpan_joke.md",
   "prompt_path": "prompts/2026-12-09_2030_generation_prompt.md",
-  "status": "generated",
+  "status": "published",
   "page_texts": [
     "貓：痛成這樣，還按加強？",
     "我：剛跟我哥說，這台超舒服。",
@@ -94,5 +94,9 @@
     6.333,
     6.333,
     6.0
-  ]
+  ],
+  "instagram_media_id": "17917594191477024",
+  "instagram_story_media_id": "18140401753632892",
+  "instagram_story_status": "published",
+  "published_at": "2026-12-09T20:51:21"
 }
