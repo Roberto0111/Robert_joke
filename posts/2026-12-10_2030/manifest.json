@@ -12,7 +12,7 @@
   ],
   "caption_path": "captions/2026-12-10_2030_deadpan_joke.md",
   "prompt_path": "prompts/2026-12-10_2030_generation_prompt.md",
-  "status": "generated",
+  "status": "published",
   "page_texts": [
     "我：怕劇透，還在查攻略。",
     "我：每個寶箱，都先查內容。",
@@ -88,5 +88,9 @@
     6.333,
     6.333,
     6.0
-  ]
+  ],
+  "instagram_media_id": "18082848269564742",
+  "instagram_story_media_id": "18103613975446271",
+  "instagram_story_status": "published",
+  "published_at": "2026-12-10T20:56:12"
 }
