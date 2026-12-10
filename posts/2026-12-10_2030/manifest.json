@@ -1,0 +1,92 @@
+{
+  "run_id": "2026-12-10_2030",
+  "content_mode": "life_dialogue",
+  "mood": "comic",
+  "topic": "怕漏寶物而查攻略",
+  "image_paths": [
+    "assets/2026-12-10_2030_deadpan_joke_01.png",
+    "assets/2026-12-10_2030_deadpan_joke_02.png",
+    "assets/2026-12-10_2030_deadpan_joke_03.png",
+    "assets/2026-12-10_2030_deadpan_joke_04.png",
+    "assets/2026-12-10_2030_deadpan_joke_05.png"
+  ],
+  "caption_path": "captions/2026-12-10_2030_deadpan_joke.md",
+  "prompt_path": "prompts/2026-12-10_2030_generation_prompt.md",
+  "status": "generated",
+  "page_texts": [
+    "我：怕劇透，還在查攻略。",
+    "我：每個寶箱，都先查內容。",
+    "貓：不查會怎樣？",
+    "我：少拿一件，就覺得虧。",
+    "貓：寶箱沒漏，驚喜漏光了。"
+  ],
+  "growth_experiment": {
+    "id": "organic_v4_action_scale_20261120_explore",
+    "label": "首格動作中近景（免費探索，非優勝）",
+    "hook_style": "第一格直接是Roberto坦白自己正在做的尷尬選擇；含說話者最多16字，具體到能看見矛盾，不先講道理。首格只改取景尺度：Roberto的臉、正在做事的手、關鍵道具與賓士貓表情作中近景，占去大半畫面，減少無關空白；完整首句仍清楚，不裁掉貓或關鍵動作。其餘四頁、首句說話者既有輪替、題材輪替、五頁30秒與音樂時段不變。",
+    "topic_pillar": "休息：假日、興趣與對自己的要求",
+    "conclusion_style": "貓一句話翻轉前面場景；自然有餘味即可，不硬塞教訓或制式判斷問句",
+    "cta_style": "用故事最後一句收尾；不索取留言、按讚、分享或收藏",
+    "reel_seconds": 30,
+    "cycle_id": "organic_v4_action_scale_20261120",
+    "scheduled_for": "2026-12-10",
+    "review_on": "2026-12-04",
+    "checkpoint_on": "2026-11-24",
+    "status": "free_exploration_not_winner",
+    "hypothesis": "只改首格動作取景尺度；與舊期僅描述性比較，故事不同不能歸因。",
+    "decision_rule": "同齡72–96小時至少5篇、觸及200；分享收藏為0不得稱勝出。12/18硬期限重新決定去留，不自動加權或付費。",
+    "speaker_rotation": "Roberto先自曝一句",
+    "starts_on": "2026-11-20",
+    "decision_deadline": "2026-12-18"
+  },
+  "candidate_count": 12,
+  "non_workplace_candidate_count": 12,
+  "selected_score": {
+    "relatability": 5,
+    "natural_dialogue": 5,
+    "insight": 4,
+    "save_share_value": 5,
+    "total": 19,
+    "interpretation": "Subjective editorial screening only; not measured performance."
+  },
+  "likeness_reference": "assets/main_character_reference.jpg",
+  "generation_method": "Built-in image_gen; five page generations plus five framing/typography corrections; exactly five selected final images. macOS sips dimensions normalization only.",
+  "imagegen_requests_path": "posts/2026-12-10_2030/imagegen_requests.json",
+  "reference_study": {
+    "status": "unavailable",
+    "fallback": "original fixed five-beat life dialogue; no unseen source content inferred"
+  },
+  "music_profile": "playful_clown_instrumental_v1",
+  "soundtrack": {
+    "profile": "playful_clown_instrumental_v1",
+    "rationale": "Wordless plucked strings, short bass and woodblock fit furtive checking, embarrassed admission and the dry missed-surprise reversal. Existing profile retained.",
+    "audio_generated": false
+  },
+  "reel_target_seconds": 30,
+  "reel_generated": false,
+  "validation_path": "posts/2026-12-10_2030/validation.json",
+  "qa_status": "passed_visual_and_file_validation",
+  "spoken_review": {
+    "text_rhythm_review": "completed before first image",
+    "audible_playback": "unverified; local system voice attempt returned sandbox Operation not permitted"
+  },
+  "published": false,
+  "page_durations_seconds": [
+    5.0,
+    6.333,
+    6.333,
+    6.333,
+    6.0
+  ],
+  "publish_format": "reel",
+  "video_path": "assets/2026-12-10_2030_deadpan_joke_reel.mp4",
+  "motion_style": "mini_clown_2_5d_v1",
+  "reel_seconds": 30,
+  "page_durations": [
+    5.0,
+    6.333,
+    6.333,
+    6.333,
+    6.0
+  ]
+}
