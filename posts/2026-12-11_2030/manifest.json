@@ -12,7 +12,7 @@
   ],
   "caption_path": "captions/2026-12-11_2030_deadpan_joke.md",
   "prompt_path": "prompts/2026-12-11_2030_generation_prompt.md",
-  "status": "generated",
+  "status": "published",
   "page_texts": [
     "貓：說好不送，還藏禮物？",
     "我：一點心意，不算禮物。",
@@ -81,5 +81,9 @@
     6.333,
     6.333,
     6.0
-  ]
+  ],
+  "instagram_media_id": "18025884389942050",
+  "instagram_story_media_id": "18119743328158713",
+  "instagram_story_status": "published",
+  "published_at": "2026-12-11T20:55:33"
 }
