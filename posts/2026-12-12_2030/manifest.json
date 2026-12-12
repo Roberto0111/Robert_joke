@@ -12,7 +12,7 @@
   ],
   "caption_path": "captions/2026-12-12_2030_deadpan_joke.md",
   "prompt_path": "prompts/2026-12-12_2030_generation_prompt.md",
-  "status": "generated",
+  "status": "published",
   "page_texts": [
     "我：想睡了，還在回晚安。",
     "我：牙都刷完，又來一張月亮。",
@@ -212,5 +212,9 @@
     6.333,
     6.333,
     6.0
-  ]
+  ],
+  "instagram_media_id": "18162685705509697",
+  "instagram_story_media_id": "18173781028486789",
+  "instagram_story_status": "published",
+  "published_at": "2026-12-12T20:50:36"
 }
