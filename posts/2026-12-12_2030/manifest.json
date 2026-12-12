@@ -1,0 +1,216 @@
+{
+  "run_id": "2026-12-12_2030",
+  "content_mode": "life_dialogue",
+  "mood": "comic",
+  "topic": "想睡卻停不下來的晚安接力",
+  "image_paths": [
+    "assets/2026-12-12_2030_deadpan_joke_01.png",
+    "assets/2026-12-12_2030_deadpan_joke_02.png",
+    "assets/2026-12-12_2030_deadpan_joke_03.png",
+    "assets/2026-12-12_2030_deadpan_joke_04.png",
+    "assets/2026-12-12_2030_deadpan_joke_05.png"
+  ],
+  "caption_path": "captions/2026-12-12_2030_deadpan_joke.md",
+  "prompt_path": "prompts/2026-12-12_2030_generation_prompt.md",
+  "status": "generated",
+  "page_texts": [
+    "我：想睡了，還在回晚安。",
+    "我：牙都刷完，又來一張月亮。",
+    "貓：你還想聊？",
+    "我：怕不回，像是我先趕人。",
+    "貓：你們的晚安，誰接誰熬夜。"
+  ],
+  "growth_experiment": {
+    "id": "organic_v4_action_scale_20261120_explore",
+    "label": "首格動作中近景（免費探索，非優勝）",
+    "hook_style": "第一格直接是Roberto坦白自己正在做的尷尬選擇；含說話者最多16字，具體到能看見矛盾，不先講道理。首格只改取景尺度：Roberto的臉、正在做事的手、關鍵道具與賓士貓表情作中近景，占去大半畫面，減少無關空白；完整首句仍清楚，不裁掉貓或關鍵動作。其餘四頁、首句說話者既有輪替、題材輪替、五頁30秒與音樂時段不變。",
+    "topic_pillar": "數位生活：已讀、群組與社交比較",
+    "conclusion_style": "貓一句話翻轉前面場景；自然有餘味即可，不硬塞教訓或制式判斷問句",
+    "cta_style": "用故事最後一句收尾；不索取留言、按讚、分享或收藏",
+    "reel_seconds": 30,
+    "cycle_id": "organic_v4_action_scale_20261120",
+    "scheduled_for": "2026-12-12",
+    "review_on": "2026-12-04",
+    "checkpoint_on": "2026-11-24",
+    "status": "free_exploration_not_winner",
+    "hypothesis": "只改首格動作取景尺度；與舊期僅描述性比較，故事不同不能歸因。",
+    "decision_rule": "同齡72–96小時至少5篇、觸及200；分享收藏為0不得稱勝出。12/18硬期限重新決定去留，不自動加權或付費。",
+    "speaker_rotation": "Roberto先自曝一句",
+    "starts_on": "2026-11-20",
+    "decision_deadline": "2026-12-18"
+  },
+  "reel_seconds": 30,
+  "timing_policy": "保留既有pipeline五頁30秒及每頁至少5秒；本次不覆寫個別頁時長、不改音樂時段、不生成影片。",
+  "music_profile": "playful_clown_instrumental_v1",
+  "soundtrack": {
+    "profile": "playful_clown_instrumental_v1",
+    "rationale": "俏皮撥弦、短促低音與木魚適合睏到不行仍繼續回晚安的自我打臉和貓的乾吐槽。",
+    "preserve_existing_segment": true,
+    "audio_generated": false
+  },
+  "likeness_reference": "assets/main_character_reference.jpg",
+  "generation_method": "Built-in image_gen: five initial pages and one targeted phone-back correction. Five selected outputs, proportionally cropped/resampled to exact canvas dimensions with sips.",
+  "source_study": {
+    "status": "unavailable",
+    "context_path": "posts/2026-12-12_2030/reference_context.txt",
+    "fallback": "Original five-beat life dialogue; no source post viewed or imitated."
+  },
+  "trend_context_used": false,
+  "candidate_count": 12,
+  "non_workplace_candidate_count": 12,
+  "selected_candidate": {
+    "id": "A",
+    "scores": {
+      "relatability": 5,
+      "natural_dialogue": 5,
+      "insight": 4,
+      "save_share_potential": 5
+    },
+    "total": 19,
+    "basis": "Highest subjective editorial total; not measured audience performance."
+  },
+  "validation": {
+    "exactly_five_pngs": true,
+    "all_dimensions_valid": true,
+    "first_line_characters": 12,
+    "caption_hashtags": [
+      "#人生對話",
+      "#數位生活",
+      "#晚安",
+      "#聊天日常"
+    ],
+    "caption_ends_with_page_five": true,
+    "independent_visual_review": "passed",
+    "ocr_note": "Supplemental full-image OCR misrecognized some glyphs and normalized punctuation; exact text was verified visually.",
+    "images": [
+      {
+        "page": 1,
+        "path": "assets/2026-12-12_2030_deadpan_joke_01.png",
+        "dimensions": [
+          1080,
+          1350
+        ],
+        "bytes": 2360313,
+        "sha256": "e97dc4cab2aab4eedcb6efcec91d522e578e2c60aaa55b32819960f7cbde6637",
+        "headline_bounds": [
+          119,
+          91,
+          980,
+          161
+        ],
+        "headline_margins_px": {
+          "left": 119,
+          "top": 91,
+          "right": 100
+        },
+        "text_characters": 12,
+        "text_visually_verified": true
+      },
+      {
+        "page": 2,
+        "path": "assets/2026-12-12_2030_deadpan_joke_02.png",
+        "dimensions": [
+          1080,
+          1350
+        ],
+        "bytes": 2311984,
+        "sha256": "0cb8642b7470054e2fa0c749dc7d790f228d1e3efdbf2861642387af118a5a65",
+        "headline_bounds": [
+          117,
+          122,
+          978,
+          182
+        ],
+        "headline_margins_px": {
+          "left": 117,
+          "top": 122,
+          "right": 102
+        },
+        "text_characters": 14,
+        "text_visually_verified": true
+      },
+      {
+        "page": 3,
+        "path": "assets/2026-12-12_2030_deadpan_joke_03.png",
+        "dimensions": [
+          1080,
+          1350
+        ],
+        "bytes": 2299097,
+        "sha256": "85efd921b94c60548d7fb42b2803901ad984019e6f8b26deda5ef53eb792634d",
+        "headline_bounds": [
+          242,
+          92,
+          873,
+          177
+        ],
+        "headline_margins_px": {
+          "left": 242,
+          "top": 92,
+          "right": 207
+        },
+        "text_characters": 7,
+        "text_visually_verified": true
+      },
+      {
+        "page": 4,
+        "path": "assets/2026-12-12_2030_deadpan_joke_04.png",
+        "dimensions": [
+          1080,
+          1350
+        ],
+        "bytes": 2311673,
+        "sha256": "13a5e02f941912a907ab1c68fab983d6aef9bc68d83c3333f839bc647963dd34",
+        "headline_bounds": [
+          124,
+          122,
+          973,
+          187
+        ],
+        "headline_margins_px": {
+          "left": 124,
+          "top": 122,
+          "right": 107
+        },
+        "text_characters": 13,
+        "text_visually_verified": true
+      },
+      {
+        "page": 5,
+        "path": "assets/2026-12-12_2030_deadpan_joke_05.png",
+        "dimensions": [
+          1080,
+          1350
+        ],
+        "bytes": 2335137,
+        "sha256": "c6634eb074c7e9b8ba00c24b5f6f9a928a711b016c76224606ec099352291638",
+        "headline_bounds": [
+          119,
+          113,
+          987,
+          173
+        ],
+        "headline_margins_px": {
+          "left": 119,
+          "top": 113,
+          "right": 93
+        },
+        "text_characters": 14,
+        "text_visually_verified": true
+      }
+    ]
+  },
+  "published": false,
+  "git_push_performed": false,
+  "video_generated": false,
+  "publish_format": "reel",
+  "video_path": "assets/2026-12-12_2030_deadpan_joke_reel.mp4",
+  "motion_style": "mini_clown_2_5d_v1",
+  "page_durations": [
+    5.0,
+    6.333,
+    6.333,
+    6.333,
+    6.0
+  ]
+}
