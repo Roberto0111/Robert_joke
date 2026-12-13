@@ -12,7 +12,7 @@
   ],
   "caption_path": "captions/2026-12-13_2030_deadpan_joke.md",
   "prompt_path": "prompts/2026-12-13_2030_generation_prompt.md",
-  "status": "generated",
+  "status": "published",
   "page_texts": [
     "貓：媽才開口，你就報結局？",
     "我：阿里山那次，最後沒等到日出。",
@@ -171,5 +171,9 @@
     6.333,
     6.333,
     6.0
-  ]
+  ],
+  "instagram_media_id": "17948813016388515",
+  "instagram_story_media_id": "18148347382593689",
+  "instagram_story_status": "published",
+  "published_at": "2026-12-13T20:49:13"
 }
