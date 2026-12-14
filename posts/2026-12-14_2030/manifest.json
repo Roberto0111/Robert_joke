@@ -12,7 +12,7 @@
   ],
   "caption_path": "captions/2026-12-14_2030_deadpan_joke.md",
   "prompt_path": "prompts/2026-12-14_2030_generation_prompt.md",
-  "status": "generated",
+  "status": "published",
   "dialogue": [
     "我：午休半小時，設五個鬧鐘。",
     "我：每隔五分鐘，就有一個叫。",
@@ -95,5 +95,9 @@
     6.333,
     6.333,
     6.0
-  ]
+  ],
+  "instagram_media_id": "18099737801165842",
+  "instagram_story_media_id": "17962842372315283",
+  "instagram_story_status": "published",
+  "published_at": "2026-12-14T20:44:43"
 }
