@@ -1,0 +1,104 @@
+{
+  "run_id": "2026-12-15_2030",
+  "content_mode": "life_dialogue",
+  "mood": "comic",
+  "topic": "怕朋友借宿，先拆掉自己的床",
+  "image_paths": [
+    "assets/2026-12-15_2030_deadpan_joke_01.png",
+    "assets/2026-12-15_2030_deadpan_joke_02.png",
+    "assets/2026-12-15_2030_deadpan_joke_03.png",
+    "assets/2026-12-15_2030_deadpan_joke_04.png",
+    "assets/2026-12-15_2030_deadpan_joke_05.png"
+  ],
+  "caption_path": "captions/2026-12-15_2030_deadpan_joke.md",
+  "prompt_path": "prompts/2026-12-15_2030_generation_prompt.md",
+  "status": "generated",
+  "dialogue": [
+    "貓：怕他借宿，你拆自己床？",
+    "我：床墊也藏好，免得又住下。",
+    "貓：不能直接說不留宿？",
+    "我：怕他覺得，我不歡迎他。",
+    "貓：人還沒來，你先沒床睡。"
+  ],
+  "growth_experiment": {
+    "id": "organic_v4_action_scale_20261120_explore",
+    "label": "首格動作中近景（免費探索，非優勝）",
+    "hook_style": "第一格直接是貓對眼前動作的吐槽或追問；含說話者最多16字，具體到能看見矛盾，不先講道理。首格只改取景尺度：Roberto的臉、正在做事的手、關鍵道具與賓士貓表情作中近景，占去大半畫面，減少無關空白；完整首句仍清楚，不裁掉貓或關鍵動作。其餘四頁、首句說話者既有輪替、題材輪替、五頁30秒與音樂時段不變。",
+    "topic_pillar": "友情：邀約、拒絕與不好意思說出口的小事",
+    "conclusion_style": "貓一句話翻轉前面場景；自然有餘味即可，不硬塞教訓或制式判斷問句",
+    "cta_style": "用故事最後一句收尾；不索取留言、按讚、分享或收藏",
+    "reel_seconds": 30,
+    "cycle_id": "organic_v4_action_scale_20261120",
+    "scheduled_for": "2026-12-15",
+    "review_on": "2026-12-04",
+    "checkpoint_on": "2026-11-24",
+    "status": "free_exploration_not_winner",
+    "hypothesis": "只改首格動作取景尺度；與舊期僅描述性比較，故事不同不能歸因。",
+    "decision_rule": "同齡72–96小時至少5篇、觸及200；分享收藏為0不得稱勝出。12/18硬期限重新決定去留，不自動加權或付費。",
+    "speaker_rotation": "貓先戳破一句",
+    "starts_on": "2026-11-20",
+    "decision_deadline": "2026-12-18"
+  },
+  "reel_target_seconds": 30,
+  "reel_minimum_page_seconds": 5,
+  "soundtrack": "playful_clown_instrumental_v1",
+  "soundtrack_timing": "preserve_existing_pipeline_segment",
+  "generation_engine": "built-in image_gen",
+  "validation_path": "posts/2026-12-15_2030/work/validation.json",
+  "image_checks": [
+    {
+      "path": "assets/2026-12-15_2030_deadpan_joke_01.png",
+      "width": 1080,
+      "height": 1350,
+      "mode": "RGB",
+      "bytes": 2294402,
+      "sha256": "ec71fb70a8388d44b88df2c7b3dfa3f8b0a407c56596e4c718baf21bc5a5feca"
+    },
+    {
+      "path": "assets/2026-12-15_2030_deadpan_joke_02.png",
+      "width": 1080,
+      "height": 1350,
+      "mode": "RGB",
+      "bytes": 2053722,
+      "sha256": "ca11b179f24df714d3bd8e6a4d4699572d1216fc3cffd97969f0b6433091ce07"
+    },
+    {
+      "path": "assets/2026-12-15_2030_deadpan_joke_03.png",
+      "width": 1080,
+      "height": 1350,
+      "mode": "RGB",
+      "bytes": 2061324,
+      "sha256": "188844c2f7deacc7cc699c1595c084539aae2ec86850e7d31013a575712a1f3e"
+    },
+    {
+      "path": "assets/2026-12-15_2030_deadpan_joke_04.png",
+      "width": 1080,
+      "height": 1350,
+      "mode": "RGB",
+      "bytes": 2060109,
+      "sha256": "bec378676f748f17e320afd7f1ce8c480134c290244abc4f558e1a4495ce2f55"
+    },
+    {
+      "path": "assets/2026-12-15_2030_deadpan_joke_05.png",
+      "width": 1080,
+      "height": 1350,
+      "mode": "RGB",
+      "bytes": 2055689,
+      "sha256": "f1b45db5e5ecbdb5d4f949910664b6eeb184951b6f018fbdff7e54adbc83cd75"
+    }
+  ],
+  "publication_performed": false,
+  "git_push_performed": false,
+  "music_profile": "playful_clown_instrumental_v1",
+  "publish_format": "reel",
+  "video_path": "assets/2026-12-15_2030_deadpan_joke_reel.mp4",
+  "motion_style": "mini_clown_2_5d_v1",
+  "reel_seconds": 30,
+  "page_durations": [
+    5.0,
+    6.333,
+    6.333,
+    6.333,
+    6.0
+  ]
+}
