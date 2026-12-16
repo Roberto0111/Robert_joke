@@ -12,7 +12,7 @@
   ],
   "caption_path": "captions/2026-12-16_2030_deadpan_joke.md",
   "prompt_path": "prompts/2026-12-16_2030_generation_prompt.md",
-  "status": "generated",
+  "status": "published",
   "dialogue": [
     "我：賣果汁機，先買攝影燈。",
     "我：背景布也買了，拍起來才值錢。",
@@ -110,5 +110,9 @@
     6.333,
     6.333,
     6.0
-  ]
+  ],
+  "instagram_media_id": "17911736817603407",
+  "instagram_story_media_id": "18120011462041248",
+  "instagram_story_status": "published",
+  "published_at": "2026-12-16T20:45:52"
 }
