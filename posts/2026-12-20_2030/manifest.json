@@ -19,7 +19,7 @@
   ],
   "caption_path": "captions/2026-12-20_2030_deadpan_joke.md",
   "prompt_path": "prompts/2026-12-20_2030_generation_prompt.md",
-  "status": "generated",
+  "status": "published",
   "growth_experiment": {
     "id": "organic_v5_short_opening_20261218_explore",
     "label": "首格短台詞（免費探索，非優勝）",
@@ -79,5 +79,9 @@
   "publish_format": "reel",
   "video_path": "assets/2026-12-20_2030_deadpan_joke_reel.mp4",
   "motion_style": "mini_clown_2_5d_v1",
-  "reel_opening": "detail"
+  "reel_opening": "detail",
+  "instagram_media_id": "18254490469309395",
+  "instagram_story_status": "published",
+  "instagram_story_media_id": "18100714943678492",
+  "published_at": "2026-12-20T20:46:25"
 }
