@@ -1,0 +1,57 @@
+{
+  "run_id": "2026-12-22_2030",
+  "content_mode": "life_dialogue",
+  "mood": "heavy",
+  "topic": "健行時假綁鞋帶偷喘，怕朋友下次不再約",
+  "dialogue": [
+    "我：綁鞋帶才能喘？",
+    "我：朋友一回頭，我就蹲下綁。",
+    "貓：不能說想歇一下？",
+    "我：怕他下次，改找走得快的。",
+    "貓：他肯等鞋帶，你卻不敢讓他等你。"
+  ],
+  "image_paths": [
+    "assets/2026-12-22_2030_deadpan_joke_01.png",
+    "assets/2026-12-22_2030_deadpan_joke_02.png",
+    "assets/2026-12-22_2030_deadpan_joke_03.png",
+    "assets/2026-12-22_2030_deadpan_joke_04.png",
+    "assets/2026-12-22_2030_deadpan_joke_05.png"
+  ],
+  "caption_path": "captions/2026-12-22_2030_deadpan_joke.md",
+  "prompt_path": "prompts/2026-12-22_2030_generation_prompt.md",
+  "status": "generated",
+  "music_profile": "weighty_clown_instrumental_v1",
+  "reel_seconds": 30,
+  "audio_narration": false,
+  "growth_experiment": {
+    "id": "organic_v5_short_opening_20261218_explore",
+    "label": "首格短台詞（免費探索，非優勝）",
+    "hook_style": "第一格直接是Roberto坦白自己正在做的尷尬選擇；含說話者最多10字，具體到能看見矛盾，不先講道理。沿用既有首格中近景：臉、手、具體道具、賓士貓表情與完整台詞清楚可見。本期唯一新變因是首格文字長度：含說話者與標點最多10字，不計空白和換行。用具體動作或物品呈現矛盾，不改成抽象金句；其餘四頁、說話者和題材輪替、五頁30秒、音樂、20:30不變。",
+    "topic_pillar": "友情：邀約、拒絕與不好意思說出口的小事",
+    "conclusion_style": "貓一句話翻轉前面場景；自然有餘味即可，不硬塞教訓或制式判斷問句",
+    "cta_style": "用故事最後一句收尾；不索取留言、按讚、分享或收藏",
+    "reel_seconds": 30,
+    "cycle_id": "organic_v5_short_opening_20261218",
+    "scheduled_for": "2026-12-22",
+    "review_on": "2026-12-29",
+    "checkpoint_on": "2026-12-22",
+    "status": "free_exploration_not_winner",
+    "hypothesis": "只將首格台詞由最多16字縮為最多10字，降低首次閱讀負擔；不同故事只作描述性比較。",
+    "decision_rule": "同齡72–96小時至少5篇、觸及200；分享收藏為0不得稱勝出。2027-01-01硬期限重新決定去留，不自動加權或付費。",
+    "first_line_max_chars": 10,
+    "speaker_rotation": "Roberto先自曝一句",
+    "starts_on": "2026-12-18",
+    "decision_deadline": "2027-01-01"
+  },
+  "publish_format": "reel",
+  "video_path": "assets/2026-12-22_2030_deadpan_joke_reel.mp4",
+  "motion_style": "mini_clown_2_5d_v1",
+  "page_durations": [
+    5.0,
+    6.333,
+    6.333,
+    6.333,
+    6.0
+  ],
+  "reel_opening": "question"
+}
