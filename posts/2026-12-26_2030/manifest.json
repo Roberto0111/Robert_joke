@@ -1,0 +1,80 @@
+{
+  "run_id": "2026-12-26_2030",
+  "content_mode": "life_dialogue",
+  "mood": "comic",
+  "topic": "報平安前忙著修自拍眼袋",
+  "dialogue": [
+    "我：報平安，先修圖。",
+    "我：眼袋修掉，再傳給我媽。",
+    "貓：不是說到了就傳？",
+    "我：怕她看我累，又替我擔心。",
+    "貓：平安還沒報，失聯倒是演上了。"
+  ],
+  "image_paths": [
+    "assets/2026-12-26_2030_deadpan_joke_01.png",
+    "assets/2026-12-26_2030_deadpan_joke_02.png",
+    "assets/2026-12-26_2030_deadpan_joke_03.png",
+    "assets/2026-12-26_2030_deadpan_joke_04.png",
+    "assets/2026-12-26_2030_deadpan_joke_05.png"
+  ],
+  "caption_path": "captions/2026-12-26_2030_deadpan_joke.md",
+  "prompt_path": "prompts/2026-12-26_2030_generation_prompt.md",
+  "status": "generated",
+  "soundtrack": "playful_clown_instrumental_v1",
+  "music_profile": "playful_clown_instrumental_v1",
+  "audio_narration": false,
+  "reel_target_seconds": 30,
+  "growth_experiment": {
+    "id": "organic_v5_short_opening_20261218_explore",
+    "label": "首格短台詞（免費探索，非優勝）",
+    "hook_style": "第一格直接是Roberto坦白自己正在做的尷尬選擇；含說話者最多10字，具體到能看見矛盾，不先講道理。沿用既有首格中近景：臉、手、具體道具、賓士貓表情與完整台詞清楚可見。本期唯一新變因是首格文字長度：含說話者與標點最多10字，不計空白和換行。用具體動作或物品呈現矛盾，不改成抽象金句；其餘四頁、說話者和題材輪替、五頁30秒、音樂、20:30不變。",
+    "topic_pillar": "數位生活：已讀、群組與社交比較",
+    "conclusion_style": "貓一句話翻轉前面場景；自然有餘味即可，不硬塞教訓或制式判斷問句",
+    "cta_style": "用故事最後一句收尾；不索取留言、按讚、分享或收藏",
+    "reel_seconds": 30,
+    "cycle_id": "organic_v5_short_opening_20261218",
+    "scheduled_for": "2026-12-26",
+    "review_on": "2026-12-29",
+    "checkpoint_on": "2026-12-22",
+    "status": "free_exploration_not_winner",
+    "hypothesis": "只將首格台詞由最多16字縮為最多10字，降低首次閱讀負擔；不同故事只作描述性比較。",
+    "decision_rule": "同齡72–96小時至少5篇、觸及200；分享收藏為0不得稱勝出。2027-01-01硬期限重新決定去留，不自動加權或付費。",
+    "first_line_max_chars": 10,
+    "speaker_rotation": "Roberto先自曝一句",
+    "starts_on": "2026-12-18",
+    "decision_deadline": "2027-01-01"
+  },
+  "validation": {
+    "image_count": 5,
+    "dimensions": [
+      1080,
+      1350
+    ],
+    "png_decode": "passed",
+    "dialogue_visual_check": "passed",
+    "character_and_scene_continuity": "passed",
+    "selected_hook_matches_dialogue": true,
+    "first_line_character_count": 10,
+    "caption_hashtag_count": 4,
+    "caption_ends_with_final_dialogue": true
+  },
+  "image_sha256": {
+    "assets/2026-12-26_2030_deadpan_joke_01.png": "434b6fd576a1f35cc3cf21f4f55ec7dbd113c23075bb2ed488ea436d59979106",
+    "assets/2026-12-26_2030_deadpan_joke_02.png": "95b089495f275524ee8fafbd9ee223f35818fd631461c843a7715a258609ee07",
+    "assets/2026-12-26_2030_deadpan_joke_03.png": "1f5c9f948579bb977b8d246a14df2a639bc7a02ee7144b1ac2287c342d5201ee",
+    "assets/2026-12-26_2030_deadpan_joke_04.png": "8c4fcc8c7d116b918e97513f52ce51a9354b3be69d1b0c9359eaa9c24c1c1a36",
+    "assets/2026-12-26_2030_deadpan_joke_05.png": "bfc3016060e76ade744f60fce9082b5416385308552b41f08f780fc2ae5caf92"
+  },
+  "publish_format": "reel",
+  "video_path": "assets/2026-12-26_2030_deadpan_joke_reel.mp4",
+  "motion_style": "mini_clown_2_5d_v1",
+  "reel_seconds": 30,
+  "page_durations": [
+    5.0,
+    6.333,
+    6.333,
+    6.333,
+    6.0
+  ],
+  "reel_opening": "contrast"
+}
