@@ -1,0 +1,90 @@
+{
+  "run_id": "2026-12-28_2030",
+  "content_mode": "life_dialogue",
+  "mood": "comic",
+  "topic": "自己生日，切蛋糕卻按職等分草莓",
+  "dialogue": [
+    "我：蛋糕按職等切？",
+    "我：主管那塊多放草莓，我留邊邊。",
+    "貓：今天誰生日？",
+    "我：我的。怕他覺得我只想到自己。",
+    "貓：祝你明年，升到有草莓。"
+  ],
+  "image_paths": [
+    "assets/2026-12-28_2030_deadpan_joke_01.png",
+    "assets/2026-12-28_2030_deadpan_joke_02.png",
+    "assets/2026-12-28_2030_deadpan_joke_03.png",
+    "assets/2026-12-28_2030_deadpan_joke_04.png",
+    "assets/2026-12-28_2030_deadpan_joke_05.png"
+  ],
+  "caption_path": "captions/2026-12-28_2030_deadpan_joke.md",
+  "prompt_path": "prompts/2026-12-28_2030_generation_prompt.md",
+  "status": "generated",
+  "soundtrack": "playful_clown_instrumental_v1",
+  "music_profile": "playful_clown_instrumental_v1",
+  "reel_seconds": 30,
+  "page_durations": [
+    5.0,
+    6.333,
+    6.333,
+    6.333,
+    6.0
+  ],
+  "audio_narration": false,
+  "generation_scope": "five_carousel_images_and_text_only",
+  "growth_experiment": {
+    "id": "organic_v5_short_opening_20261218_explore",
+    "label": "首格短台詞（免費探索，非優勝）",
+    "hook_style": "第一格直接是Roberto坦白自己正在做的尷尬選擇；含說話者最多10字，具體到能看見矛盾，不先講道理。沿用既有首格中近景：臉、手、具體道具、賓士貓表情與完整台詞清楚可見。本期唯一新變因是首格文字長度：含說話者與標點最多10字，不計空白和換行。用具體動作或物品呈現矛盾，不改成抽象金句；其餘四頁、說話者和題材輪替、五頁30秒、音樂、20:30不變。",
+    "topic_pillar": "工作：一個具體日常選擇；不要再寫離職或沉沒成本",
+    "conclusion_style": "貓一句話翻轉前面場景；自然有餘味即可，不硬塞教訓或制式判斷問句",
+    "cta_style": "用故事最後一句收尾；不索取留言、按讚、分享或收藏",
+    "reel_seconds": 30,
+    "cycle_id": "organic_v5_short_opening_20261218",
+    "scheduled_for": "2026-12-28",
+    "review_on": "2026-12-29",
+    "checkpoint_on": "2026-12-22",
+    "status": "free_exploration_not_winner",
+    "hypothesis": "只將首格台詞由最多16字縮為最多10字，降低首次閱讀負擔；不同故事只作描述性比較。",
+    "decision_rule": "同齡72–96小時至少5篇、觸及200；分享收藏為0不得稱勝出。2027-01-01硬期限重新決定去留，不自動加權或付費。",
+    "first_line_max_chars": 10,
+    "speaker_rotation": "Roberto先自曝一句",
+    "starts_on": "2026-12-18",
+    "decision_deadline": "2027-01-01"
+  },
+  "generator": "built_in_image_gen",
+  "validation": {
+    "image_count": 5,
+    "dimensions": [
+      1080,
+      1350
+    ],
+    "png_integrity": "passed_crc_and_decompression",
+    "dialogue_visual_check": "passed_all_five_exact_lines",
+    "character_and_scene_continuity": "passed",
+    "independent_visual_review": "passed",
+    "selected_hook_matches_dialogue": true,
+    "first_line_character_count": 9,
+    "all_hook_character_counts": {
+      "contrast": 9,
+      "question": 9,
+      "detail": 9
+    },
+    "caption_hashtag_count": 4,
+    "caption_ends_with_final_dialogue": true,
+    "minimum_ocr_horizontal_margin_px": 82,
+    "ocr_note": "Tesseract輔助檢查；第1頁誤多辨識一個「和」字，逐字目視確認圖片無此字；OCR標點會轉換半形。",
+    "validation_record": "posts/2026-12-28_2030/work/validation.json"
+  },
+  "image_sha256": {
+    "assets/2026-12-28_2030_deadpan_joke_01.png": "4d3d0a5349a33a92fbd29936da7561c407698e76bd61d0d6cd202ac20a995812",
+    "assets/2026-12-28_2030_deadpan_joke_02.png": "d55729667cfe7e7e7c3f1bdf41f56729c3cd84ae24a7fe2d7b9990246a0f1368",
+    "assets/2026-12-28_2030_deadpan_joke_03.png": "e69711498f4728a7748f8f98e1dd5a1f39cad30c0d4a8743b8f78243d008cd71",
+    "assets/2026-12-28_2030_deadpan_joke_04.png": "47d340d9d8420c6f709f329b1fb69a5db7defd6d4b682f74173f0004f77e7413",
+    "assets/2026-12-28_2030_deadpan_joke_05.png": "168659754cf3c12c8b9cb5c6449165d6698e814e6b0f53ae4f6d870fa8c6ba31"
+  },
+  "publish_format": "reel",
+  "video_path": "assets/2026-12-28_2030_deadpan_joke_reel.mp4",
+  "motion_style": "mini_clown_2_5d_v1",
+  "reel_opening": "question"
+}
