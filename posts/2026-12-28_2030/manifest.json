@@ -19,7 +19,7 @@
   ],
   "caption_path": "captions/2026-12-28_2030_deadpan_joke.md",
   "prompt_path": "prompts/2026-12-28_2030_generation_prompt.md",
-  "status": "generated",
+  "status": "published",
   "soundtrack": "playful_clown_instrumental_v1",
   "music_profile": "playful_clown_instrumental_v1",
   "reel_seconds": 30,
@@ -86,5 +86,9 @@
   "publish_format": "reel",
   "video_path": "assets/2026-12-28_2030_deadpan_joke_reel.mp4",
   "motion_style": "mini_clown_2_5d_v1",
-  "reel_opening": "question"
+  "reel_opening": "question",
+  "instagram_media_id": "17922988251518498",
+  "instagram_story_status": "published",
+  "instagram_story_media_id": "18107610029655243",
+  "published_at": "2026-12-28T20:46:57"
 }
