@@ -1,0 +1,128 @@
+{
+  "run_id": "2026-12-30_2030",
+  "content_mode": "life_dialogue",
+  "mood": "comic",
+  "topic": "捨不得丟漂亮舊盒，照盒子尺寸挑生日禮物",
+  "dialogue": [
+    "我：禮物照盒子買？",
+    "我：這盒捨不得丟，挑個塞得下的。",
+    "貓：他喜歡杯子嗎？",
+    "我：沒問，盒子倒是量了三遍。",
+    "貓：原來今天壽星是盒子。"
+  ],
+  "image_paths": [
+    "assets/2026-12-30_2030_deadpan_joke_01.png",
+    "assets/2026-12-30_2030_deadpan_joke_02.png",
+    "assets/2026-12-30_2030_deadpan_joke_03.png",
+    "assets/2026-12-30_2030_deadpan_joke_04.png",
+    "assets/2026-12-30_2030_deadpan_joke_05.png"
+  ],
+  "caption_path": "captions/2026-12-30_2030_deadpan_joke.md",
+  "prompt_path": "prompts/2026-12-30_2030_generation_prompt.md",
+  "status": "generated",
+  "music_profile": "playful_clown_instrumental_v1",
+  "reel_seconds": 30,
+  "audio_narration": false,
+  "publishing_requested": false,
+  "generation_tool": "built_in_image_gen",
+  "growth_experiment": {
+    "id": "organic_v5_short_opening_20261218_explore",
+    "label": "首格短台詞（免費探索，非優勝）",
+    "hook_style": "第一格直接是Roberto坦白自己正在做的尷尬選擇；含說話者最多10字，具體到能看見矛盾，不先講道理。沿用既有首格中近景：臉、手、具體道具、賓士貓表情與完整台詞清楚可見。本期唯一新變因是首格文字長度：含說話者與標點最多10字，不計空白和換行。用具體動作或物品呈現矛盾，不改成抽象金句；其餘四頁、說話者和題材輪替、五頁30秒、音樂、20:30不變。",
+    "topic_pillar": "消費：省錢、衝動購物與面子",
+    "conclusion_style": "貓一句話翻轉前面場景；自然有餘味即可，不硬塞教訓或制式判斷問句",
+    "cta_style": "用故事最後一句收尾；不索取留言、按讚、分享或收藏",
+    "reel_seconds": 30,
+    "cycle_id": "organic_v5_short_opening_20261218",
+    "scheduled_for": "2026-12-30",
+    "review_on": "2026-12-29",
+    "checkpoint_on": "2026-12-22",
+    "status": "free_exploration_not_winner",
+    "hypothesis": "只將首格台詞由最多16字縮為最多10字，降低首次閱讀負擔；不同故事只作描述性比較。",
+    "decision_rule": "同齡72–96小時至少5篇、觸及200；分享收藏為0不得稱勝出。2027-01-01硬期限重新決定去留，不自動加權或付費。",
+    "first_line_max_chars": 10,
+    "speaker_rotation": "Roberto先自曝一句",
+    "starts_on": "2026-12-18",
+    "decision_deadline": "2027-01-01"
+  },
+  "validation": {
+    "image_count": 5,
+    "image_size": [
+      1080,
+      1350
+    ],
+    "hook_character_count": 9,
+    "caption_hashtag_count": 4,
+    "dialogue_matches_artwork": "visually_verified_all_five",
+    "character_consistency": "visually_verified_all_five",
+    "anatomy_and_safe_margins": "visually_verified_all_five",
+    "images": [
+      {
+        "path": "assets/2026-12-30_2030_deadpan_joke_01.png",
+        "size": [
+          1080,
+          1350
+        ],
+        "bytes": 1810296,
+        "sha256": "47250ef8b8d4d727c411fc4f92a6c0629d86c14030c92a84ef5780793dc21f9a"
+      },
+      {
+        "path": "assets/2026-12-30_2030_deadpan_joke_02.png",
+        "size": [
+          1080,
+          1350
+        ],
+        "bytes": 1757571,
+        "sha256": "f160fe3957d004433c639407410ff4eef5700cb0d103f499b36985047c9b8936"
+      },
+      {
+        "path": "assets/2026-12-30_2030_deadpan_joke_03.png",
+        "size": [
+          1080,
+          1350
+        ],
+        "bytes": 1769971,
+        "sha256": "205c530619c9beb2a07c810055392e7d5fc3be905c44845137278b6fba519d3a"
+      },
+      {
+        "path": "assets/2026-12-30_2030_deadpan_joke_04.png",
+        "size": [
+          1080,
+          1350
+        ],
+        "bytes": 1758306,
+        "sha256": "a55d5e4a4399367748e175252c5c489a08393aac0d6e28b00c33646bac25f50a"
+      },
+      {
+        "path": "assets/2026-12-30_2030_deadpan_joke_05.png",
+        "size": [
+          1080,
+          1350
+        ],
+        "bytes": 1762512,
+        "sha256": "fef575cd14fd6593d253b0d15ce521afdf1ba14fd0d8c99f1f12d1894bea00da"
+      }
+    ],
+    "audio_narration": false,
+    "reel_seconds": 30,
+    "file_checks": "passed",
+    "independent_review": "passed",
+    "independent_review_notes": "五頁逐張與真人照片比對通過；文字、角色、貓花色、道具連續、安全留白與手部未見實質缺陷。",
+    "automated_ocr": {
+      "vision": "unavailable_nilError",
+      "tesseract": "partial_recognition",
+      "resolution": "All five headline strings verified visually by primary and independent reviewer; OCR not used as sole acceptance criterion."
+    }
+  },
+  "publish_format": "reel",
+  "video_path": "assets/2026-12-30_2030_deadpan_joke_reel.mp4",
+  "motion_style": "mini_clown_2_5d_v1",
+  "page_durations": [
+    5.0,
+    6.333,
+    6.333,
+    6.333,
+    6.0
+  ],
+  "reel_opening": "question"
+}
