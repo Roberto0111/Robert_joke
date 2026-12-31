@@ -19,7 +19,7 @@
   ],
   "caption_path": "captions/2026-12-31_2030_deadpan_joke.md",
   "prompt_path": "prompts/2026-12-31_2030_generation_prompt.md",
-  "status": "generated",
+  "status": "published",
   "music_profile": "playful_clown_instrumental_v1",
   "reel_seconds": 30,
   "audio_narration": false,
@@ -86,5 +86,9 @@
     6.333,
     6.0
   ],
-  "reel_opening": "question"
+  "reel_opening": "question",
+  "instagram_media_id": "18134173486645260",
+  "instagram_story_status": "published",
+  "instagram_story_media_id": "18033119507702403",
+  "published_at": "2026-12-31T20:45:47"
 }
