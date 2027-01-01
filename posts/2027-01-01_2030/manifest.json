@@ -1,0 +1,95 @@
+{
+  "run_id": "2027-01-01_2030",
+  "content_mode": "life_dialogue",
+  "mood": "heavy",
+  "topic": "吵完仍替對方燙面試襯衫，怕照顧被當作已經和好",
+  "dialogue": [
+    "我：吵完還燙衣。",
+    "我：他明天面試，這件不能皺。",
+    "貓：這就和好了？",
+    "我：怕他穿上，就當沒吵過。",
+    "貓：你替他燙衣，沒替他道歉。"
+  ],
+  "image_paths": [
+    "assets/2027-01-01_2030_deadpan_joke_01.png",
+    "assets/2027-01-01_2030_deadpan_joke_02.png",
+    "assets/2027-01-01_2030_deadpan_joke_03.png",
+    "assets/2027-01-01_2030_deadpan_joke_04.png",
+    "assets/2027-01-01_2030_deadpan_joke_05.png"
+  ],
+  "caption_path": "captions/2027-01-01_2030_deadpan_joke.md",
+  "prompt_path": "prompts/2027-01-01_2030_generation_prompt.md",
+  "status": "generated",
+  "music_profile": "weighty_clown_instrumental_v1",
+  "reel_seconds": 30,
+  "audio_narration": false,
+  "publishing_requested": false,
+  "generation_scope": "five_carousel_images_and_text_only",
+  "generation_tool": "built_in_image_gen",
+  "growth_experiment": {
+    "id": "organic_v6_editorial_choice_20270101_explore",
+    "label": "編輯選清楚首句（免費探索，非優勝）",
+    "hook_style": "第一格直接是Roberto坦白自己正在做的尷尬選擇；含說話者最多10字，具體到能看見矛盾，不先講道理。沿用既有首格中近景：臉、手、具體道具、賓士貓表情與完整台詞清楚可見。既有文字上限保持：含說話者與標點最多10字，不計空白和換行。用具體動作或物品呈現矛盾，不改成抽象金句；其餘四頁、說話者和題材輪替、五頁30秒、音樂、20:30不變。 三稿保留，selected由編輯選最清楚的一句並記錄理由；不採最低樣本輪替、不依歷史分數指定類型。",
+    "topic_pillar": "關係：付出、界線與真實的小對話",
+    "conclusion_style": "貓一句話翻轉前面場景；自然有餘味即可，不硬塞教訓或制式判斷問句",
+    "cta_style": "用故事最後一句收尾；不索取留言、按讚、分享或收藏",
+    "reel_seconds": 30,
+    "cycle_id": "organic_v6_editorial_choice_20270101",
+    "scheduled_for": "2027-01-01",
+    "review_on": "2027-01-12",
+    "checkpoint_on": "2027-01-05",
+    "status": "free_exploration_not_winner",
+    "hypothesis": "只改選稿機制：停止輪替指定及成效加權，編輯從同條件三稿選最清楚一句；不是優勝，故事差異僅描述比較。",
+    "decision_rule": "同齡72–96小時至少5篇、觸及200；分享收藏為0不得稱勝出。2027-01-15硬期限重新決定去留，不自動加權或付費。",
+    "first_line_max_chars": 10,
+    "selection_policy": "editorial_clarity",
+    "speaker_rotation": "Roberto先自曝一句",
+    "starts_on": "2027-01-01",
+    "decision_deadline": "2027-01-15"
+  },
+  "reference_study": {
+    "available": false,
+    "fallback": "original_five_beat_life_dialogue"
+  },
+  "trend_used": false,
+  "validation": {
+    "image_count": 5,
+    "image_size": [
+      1080,
+      1350
+    ],
+    "png_integrity": "passed_decode",
+    "dialogue_matches_artwork": "visually_verified_all_five_by_two_reviewers",
+    "character_and_scene_continuity": "passed_after_page4_hanger_correction",
+    "selected_hook_matches_dialogue": true,
+    "first_line_character_count": 8,
+    "hook_character_counts": {
+      "contrast": 8,
+      "question": 8,
+      "detail": 9
+    },
+    "caption_hashtag_count": 4,
+    "caption_ends_with_final_dialogue": true,
+    "minimum_headline_horizontal_margin_px": 114,
+    "independent_review": "passed",
+    "validation_record": "posts/2027-01-01_2030/work/validation.json"
+  },
+  "image_sha256": {
+    "assets/2027-01-01_2030_deadpan_joke_01.png": "2fae173a366baf5088916762d01a1407371d9d641f7985104adcf204b2b8a95b",
+    "assets/2027-01-01_2030_deadpan_joke_02.png": "8b0f81a5e8f63054b95fe90e262e4f5b2410f002251afc02a41f03cc8b37bb5d",
+    "assets/2027-01-01_2030_deadpan_joke_03.png": "4158afe40dc61f767e1c44a0a50bb2e739a013b6ea4185b465646d9207298b6c",
+    "assets/2027-01-01_2030_deadpan_joke_04.png": "12d81bb0d2149dcc1dc624cd237f417ebab1772fbca7fd7f9bdd6ae638e2fbd8",
+    "assets/2027-01-01_2030_deadpan_joke_05.png": "8b8e66396e4e6d4e590de47f53ba82eef08303417b09a105a4fc7aeed1627f7b"
+  },
+  "publish_format": "reel",
+  "video_path": "assets/2027-01-01_2030_deadpan_joke_reel.mp4",
+  "motion_style": "mini_clown_2_5d_v1",
+  "page_durations": [
+    5.0,
+    6.333,
+    6.333,
+    6.333,
+    6.0
+  ],
+  "reel_opening": "contrast"
+}
