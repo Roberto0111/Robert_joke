@@ -19,7 +19,7 @@
   ],
   "caption_path": "captions/2027-01-01_2030_deadpan_joke.md",
   "prompt_path": "prompts/2027-01-01_2030_generation_prompt.md",
-  "status": "generated",
+  "status": "published",
   "music_profile": "weighty_clown_instrumental_v1",
   "reel_seconds": 30,
   "audio_narration": false,
@@ -91,5 +91,9 @@
     6.333,
     6.0
   ],
-  "reel_opening": "contrast"
+  "reel_opening": "contrast",
+  "instagram_media_id": "17989256385136994",
+  "instagram_story_status": "published",
+  "instagram_story_media_id": "18140965522737657",
+  "published_at": "2027-01-01T20:47:36"
 }
