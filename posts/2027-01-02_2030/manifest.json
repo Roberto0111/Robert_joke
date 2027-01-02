@@ -1,0 +1,122 @@
+{
+  "run_id": "2027-01-02_2030",
+  "content_mode": "life_dialogue",
+  "mood": "comic",
+  "topic": "聚餐投票故意留下兩個空檔不選，怕顯得平常沒人約",
+  "dialogue": [
+    "貓：有空還劃掉？",
+    "我：聚餐投票，先留兩天不選。",
+    "貓：那兩天有事？",
+    "我：沒事。怕全選，看起來沒人約。",
+    "貓：都有人約了，你還在演有人約。"
+  ],
+  "image_paths": [
+    "assets/2027-01-02_2030_deadpan_joke_01.png",
+    "assets/2027-01-02_2030_deadpan_joke_02.png",
+    "assets/2027-01-02_2030_deadpan_joke_03.png",
+    "assets/2027-01-02_2030_deadpan_joke_04.png",
+    "assets/2027-01-02_2030_deadpan_joke_05.png"
+  ],
+  "caption_path": "captions/2027-01-02_2030_deadpan_joke.md",
+  "prompt_path": "prompts/2027-01-02_2030_generation_prompt.md",
+  "status": "generated",
+  "music_profile": "playful_clown_instrumental_v1",
+  "reel_seconds": 30,
+  "audio_narration": false,
+  "publishing_requested": false,
+  "generation_scope": "five_carousel_images_and_text_only",
+  "generation_tool": "built_in_image_gen",
+  "growth_experiment": {
+    "id": "organic_v6_editorial_choice_20270101_explore",
+    "label": "編輯選清楚首句（免費探索，非優勝）",
+    "hook_style": "第一格直接是貓對眼前動作的吐槽或追問；含說話者最多10字，具體到能看見矛盾，不先講道理。沿用既有首格中近景：臉、手、具體道具、賓士貓表情與完整台詞清楚可見。既有文字上限保持：含說話者與標點最多10字，不計空白和換行。用具體動作或物品呈現矛盾，不改成抽象金句；其餘四頁、說話者和題材輪替、五頁30秒、音樂、20:30不變。 三稿保留，selected由編輯選最清楚的一句並記錄理由；不採最低樣本輪替、不依歷史分數指定類型。",
+    "topic_pillar": "數位生活：已讀、群組與社交比較",
+    "conclusion_style": "貓一句話翻轉前面場景；自然有餘味即可，不硬塞教訓或制式判斷問句",
+    "cta_style": "用故事最後一句收尾；不索取留言、按讚、分享或收藏",
+    "reel_seconds": 30,
+    "cycle_id": "organic_v6_editorial_choice_20270101",
+    "scheduled_for": "2027-01-02",
+    "review_on": "2027-01-12",
+    "checkpoint_on": "2027-01-05",
+    "status": "free_exploration_not_winner",
+    "hypothesis": "只改選稿機制：停止輪替指定及成效加權，編輯從同條件三稿選最清楚一句；不是優勝，故事差異僅描述比較。",
+    "decision_rule": "同齡72–96小時至少5篇、觸及200；分享收藏為0不得稱勝出。2027-01-15硬期限重新決定去留，不自動加權或付費。",
+    "first_line_max_chars": 10,
+    "selection_policy": "editorial_clarity",
+    "speaker_rotation": "貓先戳破一句",
+    "starts_on": "2027-01-01",
+    "decision_deadline": "2027-01-15"
+  },
+  "reference_study": {
+    "available": false,
+    "fallback": "original_five_beat_life_dialogue"
+  },
+  "trend_used": false,
+  "image_sha256": {
+    "assets/2027-01-02_2030_deadpan_joke_01.png": "13bf3aeb705a48d29b9025e7c5fd839797d24bc6f4a1cbda717b6d05816ed9fa",
+    "assets/2027-01-02_2030_deadpan_joke_02.png": "9bbaadf3872b5ef4c79c944cd4cc35b147e139f05c5a58a130015f6a1064e3a7",
+    "assets/2027-01-02_2030_deadpan_joke_03.png": "ef8a817272967ed462badf0512d5a2b40c4c883c18805281072fa781f7587619",
+    "assets/2027-01-02_2030_deadpan_joke_04.png": "5b73927455780f0899ca50e821725facd0d287cf410f6f5c3c8826bfc3eb2d60",
+    "assets/2027-01-02_2030_deadpan_joke_05.png": "e1a544dcbfd7f309cf4af8835e2ea147653ad909db55e0325116308e594c0437"
+  },
+  "validation": {
+    "image_count": 5,
+    "image_size": [
+      1080,
+      1350
+    ],
+    "png_integrity": "passed_full_decode",
+    "dialogue_matches_artwork": "visually_verified_all_five_by_two_reviewers",
+    "character_and_scene_continuity": "passed",
+    "selected_hook_matches_dialogue": true,
+    "first_line_character_count": 8,
+    "hook_character_counts": {
+      "contrast": 8,
+      "question": 8,
+      "detail": 8
+    },
+    "caption_hashtag_count": 4,
+    "caption_ends_with_final_dialogue": true,
+    "independent_review": "passed",
+    "minor_visual_note": "第三頁選項勾號使用紅色，其餘已選頁使用綠色；五選兩空與故事事實不變。",
+    "header_safe_area_checks": [
+      {
+        "page": 1,
+        "top_text_clearance_px": 148,
+        "header_horizontal_clearance_px": 155
+      },
+      {
+        "page": 2,
+        "top_text_clearance_px": 69,
+        "header_horizontal_clearance_px": 154
+      },
+      {
+        "page": 3,
+        "top_text_clearance_px": 148,
+        "header_horizontal_clearance_px": 152
+      },
+      {
+        "page": 4,
+        "top_text_clearance_px": 74,
+        "header_horizontal_clearance_px": 139
+      },
+      {
+        "page": 5,
+        "top_text_clearance_px": 66,
+        "header_horizontal_clearance_px": 137
+      }
+    ],
+    "export_method": "macOS sips size normalization; no crop or text compositing"
+  },
+  "publish_format": "reel",
+  "video_path": "assets/2027-01-02_2030_deadpan_joke_reel.mp4",
+  "motion_style": "mini_clown_2_5d_v1",
+  "page_durations": [
+    5.0,
+    6.333,
+    6.333,
+    6.333,
+    6.0
+  ],
+  "reel_opening": "contrast"
+}
